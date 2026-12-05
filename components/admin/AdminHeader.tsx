@@ -22,6 +22,7 @@ const NAV: NavItem[] = [
   { href: "/admin/blog/categories", label: "Categorias" },
   { href: "/admin/blog/tags", label: "Tags" },
   { href: "/admin/blog/media", label: "Mídia" },
+  { href: "/admin/acessos", label: "Acessos" },
 ];
 
 /** Cabeçalho do painel: a mesma "pílula" da landing, com o menu em tela cheia no celular. */
