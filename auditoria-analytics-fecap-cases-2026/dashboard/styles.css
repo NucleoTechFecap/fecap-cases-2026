@@ -1,0 +1,55 @@
+/* Identidade visual derivada de app/globals.css do site FECAP Cases 2026. */
+:root{--ink:#062f68;--paper:#faf9f6;--orange:#ff4b23;--blue:#392bfa;--navy:#073775;--lime:#c8ff00;--cyan:#72c7ff;
+  --texto:#1d2433;--texto2:#5b6477;--linha:#e6e8ee;--card:#fff;--nd:#fff4e5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--texto);font-family:Syne,"Segoe UI",Roboto,Arial,sans-serif;font-size:15px;line-height:1.45}
+.shell{width:min(1240px,calc(100% - 40px));margin:auto}
+.topo{background:var(--navy);color:#fff;padding:28px 0 26px;border-bottom:6px solid var(--orange)}
+.topo-inner{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.kicker{margin:0 0 6px;color:var(--lime);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+h1{margin:0;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.03em;line-height:1}
+h1 span{color:var(--orange)}
+.sub{margin:8px 0 0;color:rgba(255,255,255,.78)}
+.logo{width:150px;height:auto}
+.aviso{margin:22px 0 0;padding:14px 18px;background:#fff;border-left:5px solid var(--orange);border-radius:8px;box-shadow:0 1px 3px rgba(6,47,104,.08)}
+.filtros{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end;margin:18px 0;padding:14px 18px;background:#fff;border-radius:10px;border:1px solid var(--linha)}
+.filtros label{display:grid;gap:4px;font-size:12px;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.04em}
+.filtros input,.filtros select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid #c9cedb;border-radius:6px;background:#fff;min-width:150px;text-transform:none;letter-spacing:0;font-weight:400}
+.filtros button{font:inherit;font-weight:700;padding:7px 14px;border:0;border-radius:6px;background:var(--ink);color:#fff;cursor:pointer}
+.filtros button:hover{background:var(--blue)}
+.filtro-nota{flex-basis:100%;margin:0;font-size:12.5px;color:var(--texto2);min-height:1em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:18px}
+.card{background:var(--card);border-radius:10px;padding:16px 18px;border:1px solid var(--linha);border-top:4px solid var(--blue)}
+.card.nd{border-top-color:#c9cedb;background:var(--nd)}
+.card .rot{margin:0;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--texto2)}
+.card .val{margin:6px 0 2px;font-size:34px;font-weight:800;color:var(--ink);letter-spacing:-.03em;line-height:1}
+.card.nd .val{font-size:17px;line-height:1.2;color:var(--texto2)}
+.card .det{margin:0;font-size:12.5px;color:var(--texto2)}
+.painel{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:18px 20px;margin-bottom:18px;min-width:0}
+.painel-cab h2{margin:0;font-size:18px;color:var(--ink);letter-spacing:-.01em}
+.painel-cab p{margin:3px 0 10px;font-size:13px;color:var(--texto2)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duas .painel{margin-bottom:18px}
+.grafico svg{display:block;width:100%;height:auto;overflow:visible}
+.grafico text{font-family:inherit;fill:var(--texto2);font-size:11px}
+.grafico svg.hb text{font-size:14px}
+.grafico .valor{fill:var(--texto);font-weight:700}
+.grafico .rotulo{fill:var(--texto)}
+.grafico .barra{cursor:pointer;transition:opacity .15s}
+.grafico .barra:hover,.grafico .barra:focus{opacity:.8;outline:none}
+.grafico .grade{stroke:var(--linha)}
+.tabela-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;background:var(--ink);color:#fff;padding:8px 10px;font-weight:700;white-space:nowrap}
+td{padding:7px 10px;border-bottom:1px solid var(--linha);vertical-align:top}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr:hover td{background:#f6f6ff}
+.tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700}
+.tag.ok{background:#e3f5ee;color:#0b6b52}.tag.parcial{background:#fff1d6;color:#7a5200}.tag.nao{background:#fde7e2;color:#9d2a12}
+.glossario{display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:8px 18px;margin:0}
+.glossario dt{font-weight:700;color:var(--ink)}.glossario dd{margin:0;color:var(--texto)}
+#tooltip{position:fixed;pointer-events:none;z-index:10;background:var(--ink);color:#fff;padding:8px 10px;border-radius:6px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.2);max-width:280px}
+.rodape{margin-top:20px;padding:22px 0;background:var(--navy);color:rgba(255,255,255,.75);font-size:12.5px}
+.rodape strong{color:#fff}
+@media (max-width:860px){.duas{grid-template-columns:1fr}.topo-inner{flex-direction:column;align-items:flex-start}.logo{width:110px}.glossario{grid-template-columns:1fr}}
+@media print{.filtros{display:none}.painel{break-inside:avoid}}

@@ -1,0 +1,11 @@
+rota,visualizacoes,visitantes_unicos
+/admin/blog,8,5
+/admin,7,5
+/admin/landing-page,5,5
+/admin/landing-page/preview,5,5
+/admin/blog/media,4,4
+/admin/blog/[id]/edit,3,2
+/admin/blog/categories,3,3
+/admin/blog/tags,3,2
+/admin/login,3,3
+/admin/blog/new,2,1

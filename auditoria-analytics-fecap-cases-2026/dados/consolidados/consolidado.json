@@ -1,0 +1,2384 @@
+{
+  "meta": {
+    "gerado_em": "2026-12-05T21:18:46Z",
+    "versao_scripts": "1.0.0",
+    "fuso": "America/Sao_Paulo",
+    "janela_inicio_local": "2026-11-05",
+    "janela_fim_local": "2026-12-04",
+    "dias_cobertos": 30,
+    "janela_inicio_utc": "2026-11-05T03:00:00Z",
+    "janela_fim_utc": "2026-12-05T03:00:00Z",
+    "coleta_vercel_em": "2026-12-05T20:43:59Z",
+    "granularidade_horaria_respeitada": true,
+    "janela_requisicoes_24h": {
+      "inicio_utc": "2026-12-04T20:00:00Z",
+      "fim_utc": "2026-12-05T20:00:00Z"
+    },
+    "commit_auditado": "6050a4e0549bd8bbf7bcfb45ae9a07db77b3ce13",
+    "branch": "feat/galeria-drive",
+    "lancamento_producao": "2026-09-19T20:09-03:00",
+    "evento": {
+      "inicio": "2026-10-19",
+      "fim": "2026-10-23",
+      "fonte": "Conteúdo publicado no CMS (get_published_landing) e lib/landing/defaults.ts"
+    },
+    "periodo_solicitado": {
+      "inicio": "2026-09-19",
+      "fim": "2026-12-05"
+    }
+  },
+  "kpis": {
+    "visualizacoes_paginas_publicas": 304,
+    "visitantes_unicos_paginas_publicas": 127,
+    "visualizacoes_todas_rotas": 347,
+    "visitantes_unicos_todas_rotas": 128,
+    "visualizacoes_admin": 43,
+    "visitantes_unicos_admin": 6,
+    "sessoes": null,
+    "novos_visitantes": null,
+    "visitantes_recorrentes": null,
+    "media_diaria_visualizacoes": 10.13,
+    "media_diaria_visitantes_unicos_do_dia": 4.3,
+    "visualizacoes_por_visitante": 2.39,
+    "dia_maior_visualizacao": {
+      "data": "2026-11-09",
+      "dia_semana": "Seg",
+      "visualizacoes": 49,
+      "visitantes_unicos_do_dia": 12,
+      "visualizacoes_admin_excluidas": 0
+    },
+    "dia_maior_visitantes": {
+      "data": "2026-12-03",
+      "dia_semana": "Qui",
+      "visualizacoes": 39,
+      "visitantes_unicos_do_dia": 13,
+      "visualizacoes_admin_excluidas": 11
+    },
+    "maior_pico_horario": {
+      "inicio_local": "2026-12-03T15:00-03:00",
+      "visualizacoes": 19
+    },
+    "hora_do_dia_com_mais_visualizacoes": {
+      "hora_local": "15h",
+      "visualizacoes": 33
+    },
+    "dia_da_semana_com_mais_visualizacoes": {
+      "dia": "Seg",
+      "visualizacoes": 91
+    },
+    "pagina_mais_acessada": {
+      "rota": "/",
+      "pagina": "Página inicial",
+      "visualizacoes": 127,
+      "visitantes_unicos": 98,
+      "participacao_pct": 41.8,
+      "media_diaria": 4.23,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-05",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-04",
+      "dia_de_maior_movimento": "2026-11-09 (14)",
+      "principais_origens": "(direto) (89); google.com (31); canva.com (2)",
+      "computador": 95,
+      "celular": 31,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    "principal_origem_identificada": {
+      "site_de_referencia": "google.com",
+      "canal": "Pesquisa orgânica",
+      "origem": "Google",
+      "visualizacoes": 42,
+      "visitantes_unicos": 29,
+      "participacao_pct": 13.8
+    },
+    "maior_canal": {
+      "canal": "Direto / sem referência identificada",
+      "visualizacoes": 254,
+      "participacao_pct": 83.6,
+      "visitantes_soma_por_origem": 114,
+      "origens": "Direto"
+    },
+    "dispositivo_predominante": {
+      "categoria": "Computador",
+      "codigo": "desktop",
+      "visualizacoes": 214,
+      "visitantes_unicos": 74,
+      "participacao_pct": 70.4
+    },
+    "pais_predominante": {
+      "categoria": "Brasil",
+      "codigo": "BR",
+      "visualizacoes": 289,
+      "visitantes_unicos": 114,
+      "participacao_pct": 95.1
+    },
+    "paises_distintos": 5,
+    "taxa_rejeicao": null,
+    "tempo_medio_permanencia": null,
+    "eventos_personalizados": null,
+    "conversoes": null,
+    "requisicoes_http_24h": 365,
+    "dias_com_zero_visualizacoes": 5
+  },
+  "diario": [
+    {
+      "data": "2026-11-05",
+      "dia_semana": "Qui",
+      "visualizacoes": 8,
+      "visitantes_unicos_do_dia": 4,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-06",
+      "dia_semana": "Sex",
+      "visualizacoes": 3,
+      "visitantes_unicos_do_dia": 3,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-07",
+      "dia_semana": "Sáb",
+      "visualizacoes": 4,
+      "visitantes_unicos_do_dia": 4,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-08",
+      "dia_semana": "Dom",
+      "visualizacoes": 3,
+      "visitantes_unicos_do_dia": 3,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-09",
+      "dia_semana": "Seg",
+      "visualizacoes": 49,
+      "visitantes_unicos_do_dia": 12,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-10",
+      "dia_semana": "Ter",
+      "visualizacoes": 15,
+      "visitantes_unicos_do_dia": 8,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-11",
+      "dia_semana": "Qua",
+      "visualizacoes": 11,
+      "visitantes_unicos_do_dia": 7,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-12",
+      "dia_semana": "Qui",
+      "visualizacoes": 34,
+      "visitantes_unicos_do_dia": 10,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-13",
+      "dia_semana": "Sex",
+      "visualizacoes": 21,
+      "visitantes_unicos_do_dia": 9,
+      "visualizacoes_admin_excluidas": 3
+    },
+    {
+      "data": "2026-11-14",
+      "dia_semana": "Sáb",
+      "visualizacoes": 4,
+      "visitantes_unicos_do_dia": 2,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-15",
+      "dia_semana": "Dom",
+      "visualizacoes": 0,
+      "visitantes_unicos_do_dia": 0,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-16",
+      "dia_semana": "Seg",
+      "visualizacoes": 14,
+      "visitantes_unicos_do_dia": 8,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-17",
+      "dia_semana": "Ter",
+      "visualizacoes": 8,
+      "visitantes_unicos_do_dia": 6,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-18",
+      "dia_semana": "Qua",
+      "visualizacoes": 14,
+      "visitantes_unicos_do_dia": 6,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-19",
+      "dia_semana": "Qui",
+      "visualizacoes": 4,
+      "visitantes_unicos_do_dia": 4,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-20",
+      "dia_semana": "Sex",
+      "visualizacoes": 2,
+      "visitantes_unicos_do_dia": 1,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-21",
+      "dia_semana": "Sáb",
+      "visualizacoes": 0,
+      "visitantes_unicos_do_dia": 0,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-22",
+      "dia_semana": "Dom",
+      "visualizacoes": 1,
+      "visitantes_unicos_do_dia": 1,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-23",
+      "dia_semana": "Seg",
+      "visualizacoes": 0,
+      "visitantes_unicos_do_dia": 0,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-24",
+      "dia_semana": "Ter",
+      "visualizacoes": 2,
+      "visitantes_unicos_do_dia": 2,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-25",
+      "dia_semana": "Qua",
+      "visualizacoes": 3,
+      "visitantes_unicos_do_dia": 3,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-26",
+      "dia_semana": "Qui",
+      "visualizacoes": 5,
+      "visitantes_unicos_do_dia": 2,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-27",
+      "dia_semana": "Sex",
+      "visualizacoes": 0,
+      "visitantes_unicos_do_dia": 0,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-28",
+      "dia_semana": "Sáb",
+      "visualizacoes": 0,
+      "visitantes_unicos_do_dia": 0,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-11-29",
+      "dia_semana": "Dom",
+      "visualizacoes": 8,
+      "visitantes_unicos_do_dia": 3,
+      "visualizacoes_admin_excluidas": 17
+    },
+    {
+      "data": "2026-11-30",
+      "dia_semana": "Seg",
+      "visualizacoes": 28,
+      "visitantes_unicos_do_dia": 6,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-12-01",
+      "dia_semana": "Ter",
+      "visualizacoes": 11,
+      "visitantes_unicos_do_dia": 6,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-12-02",
+      "dia_semana": "Qua",
+      "visualizacoes": 1,
+      "visitantes_unicos_do_dia": 1,
+      "visualizacoes_admin_excluidas": 0
+    },
+    {
+      "data": "2026-12-03",
+      "dia_semana": "Qui",
+      "visualizacoes": 39,
+      "visitantes_unicos_do_dia": 13,
+      "visualizacoes_admin_excluidas": 11
+    },
+    {
+      "data": "2026-12-04",
+      "dia_semana": "Sex",
+      "visualizacoes": 12,
+      "visitantes_unicos_do_dia": 5,
+      "visualizacoes_admin_excluidas": 12
+    }
+  ],
+  "semanal": [
+    {
+      "rotulo": "05/11–08/11",
+      "inicio": "2026-11-05",
+      "fim": "2026-11-08",
+      "dias_cobertos": 4,
+      "periodo_completo": false,
+      "visualizacoes": 18,
+      "visitantes_unicos": 15,
+      "visualizacoes_consulta_agregada": 19
+    },
+    {
+      "rotulo": "09/11–15/11",
+      "inicio": "2026-11-09",
+      "fim": "2026-11-15",
+      "dias_cobertos": 7,
+      "periodo_completo": true,
+      "visualizacoes": 134,
+      "visitantes_unicos": 49,
+      "visualizacoes_consulta_agregada": 135
+    },
+    {
+      "rotulo": "16/11–22/11",
+      "inicio": "2026-11-16",
+      "fim": "2026-11-22",
+      "dias_cobertos": 7,
+      "periodo_completo": true,
+      "visualizacoes": 43,
+      "visitantes_unicos": 26,
+      "visualizacoes_consulta_agregada": 43
+    },
+    {
+      "rotulo": "23/11–29/11",
+      "inicio": "2026-11-23",
+      "fim": "2026-11-29",
+      "dias_cobertos": 7,
+      "periodo_completo": true,
+      "visualizacoes": 18,
+      "visitantes_unicos": 10,
+      "visualizacoes_consulta_agregada": 18
+    },
+    {
+      "rotulo": "30/11–04/12",
+      "inicio": "2026-11-30",
+      "fim": "2026-12-04",
+      "dias_cobertos": 5,
+      "periodo_completo": false,
+      "visualizacoes": 91,
+      "visitantes_unicos": 29,
+      "visualizacoes_consulta_agregada": 91
+    }
+  ],
+  "mensal": [
+    {
+      "rotulo": "11/2026",
+      "inicio": "2026-11-05",
+      "fim": "2026-11-30",
+      "dias_cobertos": 26,
+      "periodo_completo": false,
+      "visualizacoes": 241,
+      "visitantes_unicos": 104,
+      "visualizacoes_consulta_agregada": 243
+    },
+    {
+      "rotulo": "12/2026",
+      "inicio": "2026-12-01",
+      "fim": "2026-12-04",
+      "dias_cobertos": 4,
+      "periodo_completo": false,
+      "visualizacoes": 63,
+      "visitantes_unicos": 24,
+      "visualizacoes_consulta_agregada": 64
+    }
+  ],
+  "mapa_calor": {
+    "dias": [
+      "Seg",
+      "Ter",
+      "Qua",
+      "Qui",
+      "Sex",
+      "Sáb",
+      "Dom"
+    ],
+    "horas": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "valores": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        3,
+        15,
+        17,
+        16,
+        6,
+        5,
+        0,
+        8,
+        8,
+        6,
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        5,
+        0,
+        3,
+        4,
+        1,
+        0,
+        0,
+        1,
+        3,
+        0,
+        6,
+        0,
+        0,
+        2,
+        0,
+        5
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        1,
+        0,
+        3,
+        1,
+        0,
+        1,
+        1,
+        0,
+        8,
+        2,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        3,
+        5,
+        2,
+        8,
+        21,
+        8,
+        5,
+        0,
+        4,
+        3,
+        16,
+        5,
+        4
+      ],
+      [
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        5,
+        0,
+        1,
+        5,
+        2,
+        0,
+        2,
+        10,
+        5,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        4,
+        3,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "por_hora_local": [
+    4,
+    2,
+    1,
+    2,
+    4,
+    0,
+    2,
+    0,
+    8,
+    6,
+    11,
+    15,
+    27,
+    25,
+    29,
+    33,
+    22,
+    19,
+    21,
+    13,
+    17,
+    21,
+    7,
+    15
+  ],
+  "paginas": [
+    {
+      "rota": "/",
+      "pagina": "Página inicial",
+      "visualizacoes": 127,
+      "visitantes_unicos": 98,
+      "participacao_pct": 41.8,
+      "media_diaria": 4.23,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-05",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-04",
+      "dia_de_maior_movimento": "2026-11-09 (14)",
+      "principais_origens": "(direto) (89); google.com (31); canva.com (2)",
+      "computador": 95,
+      "celular": 31,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    {
+      "rota": "/blog/[slug]",
+      "pagina": "Artigos do blog (somados)",
+      "visualizacoes": 47,
+      "visitantes_unicos": 26,
+      "participacao_pct": 15.5,
+      "media_diaria": 1.57,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-05",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-04",
+      "dia_de_maior_movimento": "2026-11-09 (16)",
+      "principais_origens": "(direto) (47)",
+      "computador": 18,
+      "celular": 26,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    {
+      "rota": "/blog",
+      "pagina": "Página principal do blog",
+      "visualizacoes": 31,
+      "visitantes_unicos": 16,
+      "participacao_pct": 10.2,
+      "media_diaria": 1.03,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-05",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-03",
+      "dia_de_maior_movimento": "2026-11-09 (11)",
+      "principais_origens": "(direto) (28); google.com (3)",
+      "computador": 23,
+      "celular": 7,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    {
+      "rota": "/sobre",
+      "pagina": "Sobre",
+      "visualizacoes": 28,
+      "visitantes_unicos": 18,
+      "participacao_pct": 9.2,
+      "media_diaria": 0.93,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-09",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-04",
+      "dia_de_maior_movimento": "2026-12-03 (9)",
+      "principais_origens": "(direto) (23); google.com (5)",
+      "computador": 22,
+      "celular": 5,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    {
+      "rota": "/programacao",
+      "pagina": "Programação",
+      "visualizacoes": 21,
+      "visitantes_unicos": 15,
+      "participacao_pct": 6.9,
+      "media_diaria": 0.7,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-09",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-04",
+      "dia_de_maior_movimento": "2026-11-12 (4)",
+      "principais_origens": "(direto) (20); bing.com (1)",
+      "computador": 18,
+      "celular": 2,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    {
+      "rota": "/galeria",
+      "pagina": "Galeria",
+      "visualizacoes": 19,
+      "visitantes_unicos": 16,
+      "participacao_pct": 6.2,
+      "media_diaria": 0.63,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-09",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-03",
+      "dia_de_maior_movimento": "2026-11-13 (6)",
+      "principais_origens": "(direto) (19)",
+      "computador": 14,
+      "celular": 5,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    {
+      "rota": "/patrocinadores",
+      "pagina": "Patrocinadores",
+      "visualizacoes": 15,
+      "visitantes_unicos": 10,
+      "participacao_pct": 4.9,
+      "media_diaria": 0.5,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-11",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-03",
+      "dia_de_maior_movimento": "2026-11-11 (3)",
+      "principais_origens": "(direto) (13); google.com (2)",
+      "computador": 14,
+      "celular": 1,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    {
+      "rota": "/ingressos",
+      "pagina": "Ingressos",
+      "visualizacoes": 12,
+      "visitantes_unicos": 12,
+      "participacao_pct": 3.9,
+      "media_diaria": 0.4,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-06",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-04",
+      "dia_de_maior_movimento": "2026-11-10 (2)",
+      "principais_origens": "(direto) (11); google.com (1)",
+      "computador": 6,
+      "celular": 5,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    {
+      "rota": "/contato",
+      "pagina": "Contato",
+      "visualizacoes": 2,
+      "visitantes_unicos": 2,
+      "participacao_pct": 0.7,
+      "media_diaria": 0.07,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-12",
+      "ultimo_dia_com_acesso_na_janela": "2026-11-30",
+      "dia_de_maior_movimento": "2026-11-12 (1)",
+      "principais_origens": "(direto) (2)",
+      "computador": 2,
+      "celular": 0,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    },
+    {
+      "rota": "/duvidas",
+      "pagina": "Dúvidas frequentes",
+      "visualizacoes": 2,
+      "visitantes_unicos": 2,
+      "participacao_pct": 0.7,
+      "media_diaria": 0.07,
+      "primeiro_dia_com_acesso_na_janela": "2026-11-12",
+      "ultimo_dia_com_acesso_na_janela": "2026-12-03",
+      "dia_de_maior_movimento": "2026-11-12 (1)",
+      "principais_origens": "(direto) (2)",
+      "computador": 2,
+      "celular": 0,
+      "taxa_rejeicao": "Indisponível (não exposta pela API no plano Hobby)",
+      "tempo_medio_permanencia": "Não coletado (Vercel Web Analytics não mede)"
+    }
+  ],
+  "rotas_administrativas": [
+    {
+      "rota": "/admin/blog",
+      "visualizacoes": 8,
+      "visitantes_unicos": 5
+    },
+    {
+      "rota": "/admin",
+      "visualizacoes": 7,
+      "visitantes_unicos": 5
+    },
+    {
+      "rota": "/admin/landing-page",
+      "visualizacoes": 5,
+      "visitantes_unicos": 5
+    },
+    {
+      "rota": "/admin/landing-page/preview",
+      "visualizacoes": 5,
+      "visitantes_unicos": 5
+    },
+    {
+      "rota": "/admin/blog/media",
+      "visualizacoes": 4,
+      "visitantes_unicos": 4
+    },
+    {
+      "rota": "/admin/blog/[id]/edit",
+      "visualizacoes": 3,
+      "visitantes_unicos": 2
+    },
+    {
+      "rota": "/admin/blog/categories",
+      "visualizacoes": 3,
+      "visitantes_unicos": 3
+    },
+    {
+      "rota": "/admin/blog/tags",
+      "visualizacoes": 3,
+      "visitantes_unicos": 2
+    },
+    {
+      "rota": "/admin/login",
+      "visualizacoes": 3,
+      "visitantes_unicos": 3
+    },
+    {
+      "rota": "/admin/blog/new",
+      "visualizacoes": 2,
+      "visitantes_unicos": 1
+    }
+  ],
+  "blog": {
+    "artigos_publicados": 15,
+    "artigos_com_visualizacao_na_janela": 12,
+    "visualizacoes_artigos": 47,
+    "visualizacoes_pagina_blog": 31,
+    "visitantes_artigos": 26,
+    "visitantes_pagina_blog": 16,
+    "participacao_blog_no_trafego_pct": 25.7,
+    "categorias_publicas": 0,
+    "tags_publicas": 1,
+    "primeira_publicacao": "2026-10-08T13:59:16.517+00:00",
+    "ultima_publicacao": "2026-11-04T23:42:55.341+00:00"
+  },
+  "artigos": [
+    {
+      "slug": "levi-s-apresenta-sua-historia-e-os-caminhos-para-o-futuro-no-fecap-cases",
+      "titulo": "Levi’s apresenta sua história e os caminhos para o futuro no FECAP Cases",
+      "publicado_em": "2026-11-04",
+      "visualizacoes": 14,
+      "visitantes_unicos": 8,
+      "participacao_no_blog_pct": 29.8
+    },
+    {
+      "slug": "para-onde-apontam-as-tendencias-oakley-destaca-autenticidade-e-confianca-como-pilares-do-marketing-d",
+      "titulo": "Para onde apontam as tendências? Oakley destaca autenticidade e confiança como pilares do marketing de influência no FECAP Cases",
+      "publicado_em": "2026-11-04",
+      "visualizacoes": 12,
+      "visitantes_unicos": 9,
+      "participacao_no_blog_pct": 25.5
+    },
+    {
+      "slug": "criando-auras-com-salada-mistica-como-o-audiovisual-os-cacarecos-a-comunicacao-e-a-criatividade-trab",
+      "titulo": "“Criando auras com Salada Mística”: como o audiovisual, os “cacarecos”, a comunicação e a criatividade trabalham juntos",
+      "publicado_em": "2026-11-04",
+      "visualizacoes": 6,
+      "visitantes_unicos": 4,
+      "participacao_no_blog_pct": 12.8
+    },
+    {
+      "slug": "a-experiencia-e-o-destino-mas-a-relacao-e-o-caminho-fecap-cases-une-luxo-dermocosmetica-e-estrategia",
+      "titulo": "\"A experiência é o destino, mas a relação é o caminho\": FECAP Cases une luxo, dermocosmética e estratégia de influência com especialista da Isdin",
+      "publicado_em": "2026-11-04",
+      "visualizacoes": 4,
+      "visitantes_unicos": 2,
+      "participacao_no_blog_pct": 8.5
+    },
+    {
+      "slug": "workshop-do-fecap-cases-2026-mostra-a-estudantes-como-construir-uma-marca-pessoal-a-partir-da-propri",
+      "titulo": "Workshop do FECAP Cases 2026 mostra a estudantes como construir uma marca pessoal a partir da própria história",
+      "publicado_em": "2026-11-04",
+      "visualizacoes": 3,
+      "visitantes_unicos": 2,
+      "participacao_no_blog_pct": 6.4
+    },
+    {
+      "slug": "o-fecap-cases-direcoes-esta-mais-perto-do-que-nunca-ja-consegue-sentir-a-expectativa-no-ar",
+      "titulo": "O Fecap Cases Direções está mais perto do que nunca! Já consegue sentir a expectativa no ar?",
+      "publicado_em": "2026-10-16",
+      "visualizacoes": 2,
+      "visitantes_unicos": 2,
+      "participacao_no_blog_pct": 4.3
+    },
+    {
+      "slug": "a-atencao-muda-de-lugar-painel-com-melissa-nkechi-supervisora-de-midia-na-wpp-discute-como-capturar",
+      "titulo": "\"A atenção muda de lugar\": painel com Melissa Nkechi, supervisora de mídia na WPP, discute como capturar atenção em um ecossistema fragmentado.",
+      "publicado_em": "2026-10-27",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_no_blog_pct": 2.1
+    },
+    {
+      "slug": "asics-destaca-a-relacao-entre-movimento-e-saude-mental-em-palestra-no-fecap-cases",
+      "titulo": "ASICS destaca a relação entre movimento e saúde mental em palestra no FECAP Cases",
+      "publicado_em": "2026-10-21",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_no_blog_pct": 2.1
+    },
+    {
+      "slug": "alem-do-jogo-o-que-faz-uma-pessoa-acompanhar-um-time-vibrar-por-uma-vitoria-e-se-sentir-parte-de-uma",
+      "titulo": "Além do jogo: o que faz uma pessoa acompanhar um time, vibrar por uma vitória e se sentir parte de uma comunidade?",
+      "publicado_em": "2026-10-27",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_no_blog_pct": 2.1
+    },
+    {
+      "slug": "ex-alvarista-abre-programacao-de-workshops-do-fecap-cases-com-foco-nas-estrategias-de-relacoes-publi",
+      "titulo": "Ex-alvarista abre programação de workshops do FECAP Cases com foco nas estratégias de Relações Públicas no mercado de moda",
+      "publicado_em": "2026-10-20",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_no_blog_pct": 2.1
+    },
+    {
+      "slug": "fecap-cases-2026-direcoes-chega-com-nova-plataforma-de-ingressos",
+      "titulo": "FECAP Cases - Direções chega com nova plataforma de ingressos",
+      "publicado_em": "2026-10-14",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_no_blog_pct": 2.1
+    },
+    {
+      "slug": "fecap-cases-chega-a-15-edicao-com-o-tema-direcoes-e-discute-os-caminhos-que-a-comunicacao-esta-toman",
+      "titulo": "FECAP Cases chega à 15ª edição com o tema \"Direções\" e discute os caminhos que a comunicação está tomando",
+      "publicado_em": "2026-10-08",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_no_blog_pct": 2.1
+    },
+    {
+      "slug": "como-o-movimento-cuida-da-mente-fecap-cases-e-asics-levam-intervencao-visual-ao-campus-nesta-sexta",
+      "titulo": "Como o movimento cuida da mente? FECAP Cases e ASICS levam intervenção visual ao campus nesta sexta",
+      "publicado_em": "2026-10-16",
+      "visualizacoes": 0,
+      "visitantes_unicos": 0,
+      "participacao_no_blog_pct": 0.0
+    },
+    {
+      "slug": "fecap-cases-debate-novos-caminhos-para-a-influencia-digital",
+      "titulo": "FECAP CASES debate novos caminhos para a influência digital",
+      "publicado_em": "2026-10-27",
+      "visualizacoes": 0,
+      "visitantes_unicos": 0,
+      "participacao_no_blog_pct": 0.0
+    },
+    {
+      "slug": "memoria-afetiva-e-novas-linguagens-sao-tema-de-palestra-sobre-geracoes-no-fecap-cases",
+      "titulo": "Memória afetiva e novas linguagens são tema de palestra sobre gerações no FECAP Cases",
+      "publicado_em": "2026-10-23",
+      "visualizacoes": 0,
+      "visitantes_unicos": 0,
+      "participacao_no_blog_pct": 0.0
+    }
+  ],
+  "referencias": [
+    {
+      "site_de_referencia": "(sem referência)",
+      "canal": "Direto / sem referência identificada",
+      "origem": "Direto",
+      "visualizacoes": 254,
+      "visitantes_unicos": 114,
+      "participacao_pct": 83.6
+    },
+    {
+      "site_de_referencia": "google.com",
+      "canal": "Pesquisa orgânica",
+      "origem": "Google",
+      "visualizacoes": 42,
+      "visitantes_unicos": 29,
+      "participacao_pct": 13.8
+    },
+    {
+      "site_de_referencia": "bing.com",
+      "canal": "Pesquisa orgânica",
+      "origem": "Bing",
+      "visualizacoes": 2,
+      "visitantes_unicos": 2,
+      "participacao_pct": 0.7
+    },
+    {
+      "site_de_referencia": "canva.com",
+      "canal": "Materiais de divulgação",
+      "origem": "Canva (link em material/apresentação)",
+      "visualizacoes": 2,
+      "visitantes_unicos": 2,
+      "participacao_pct": 0.7
+    },
+    {
+      "site_de_referencia": "linktr.ee",
+      "canal": "Agregador de links (bio de redes sociais)",
+      "origem": "Linktree",
+      "visualizacoes": 2,
+      "visitantes_unicos": 2,
+      "participacao_pct": 0.7
+    },
+    {
+      "site_de_referencia": "br.search.yahoo.com",
+      "canal": "Pesquisa orgânica",
+      "origem": "Yahoo",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_pct": 0.3
+    },
+    {
+      "site_de_referencia": "facebook.com",
+      "canal": "Redes sociais",
+      "origem": "Facebook",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_pct": 0.3
+    }
+  ],
+  "canais": [
+    {
+      "canal": "Direto / sem referência identificada",
+      "visualizacoes": 254,
+      "participacao_pct": 83.6,
+      "visitantes_soma_por_origem": 114,
+      "origens": "Direto"
+    },
+    {
+      "canal": "Pesquisa orgânica",
+      "visualizacoes": 45,
+      "participacao_pct": 14.8,
+      "visitantes_soma_por_origem": 32,
+      "origens": "Bing, Google, Yahoo"
+    },
+    {
+      "canal": "Materiais de divulgação",
+      "visualizacoes": 2,
+      "participacao_pct": 0.7,
+      "visitantes_soma_por_origem": 2,
+      "origens": "Canva (link em material/apresentação)"
+    },
+    {
+      "canal": "Agregador de links (bio de redes sociais)",
+      "visualizacoes": 2,
+      "participacao_pct": 0.7,
+      "visitantes_soma_por_origem": 2,
+      "origens": "Linktree"
+    },
+    {
+      "canal": "Redes sociais",
+      "visualizacoes": 1,
+      "participacao_pct": 0.3,
+      "visitantes_soma_por_origem": 1,
+      "origens": "Facebook"
+    }
+  ],
+  "canais_por_dia": {
+    "2026-11-05": {
+      "Direto / sem referência identificada": 5,
+      "Pesquisa orgânica": 2,
+      "Redes sociais": 1
+    },
+    "2026-11-06": {
+      "Direto / sem referência identificada": 3
+    },
+    "2026-11-07": {
+      "Direto / sem referência identificada": 4
+    },
+    "2026-11-08": {
+      "Direto / sem referência identificada": 2,
+      "Pesquisa orgânica": 1
+    },
+    "2026-11-09": {
+      "Direto / sem referência identificada": 49
+    },
+    "2026-11-10": {
+      "Direto / sem referência identificada": 12,
+      "Pesquisa orgânica": 3
+    },
+    "2026-11-11": {
+      "Direto / sem referência identificada": 7,
+      "Pesquisa orgânica": 4
+    },
+    "2026-11-12": {
+      "Direto / sem referência identificada": 29,
+      "Pesquisa orgânica": 4,
+      "Agregador de links (bio de redes sociais)": 1
+    },
+    "2026-11-13": {
+      "Direto / sem referência identificada": 19,
+      "Pesquisa orgânica": 2
+    },
+    "2026-11-14": {
+      "Direto / sem referência identificada": 2,
+      "Pesquisa orgânica": 2
+    },
+    "2026-11-16": {
+      "Direto / sem referência identificada": 10,
+      "Pesquisa orgânica": 4
+    },
+    "2026-11-17": {
+      "Direto / sem referência identificada": 6,
+      "Pesquisa orgânica": 1,
+      "Materiais de divulgação": 1
+    },
+    "2026-11-18": {
+      "Direto / sem referência identificada": 12,
+      "Pesquisa orgânica": 2
+    },
+    "2026-11-19": {
+      "Direto / sem referência identificada": 4
+    },
+    "2026-11-20": {
+      "Direto / sem referência identificada": 1,
+      "Pesquisa orgânica": 1
+    },
+    "2026-11-22": {
+      "Direto / sem referência identificada": 1
+    },
+    "2026-11-24": {
+      "Direto / sem referência identificada": 2
+    },
+    "2026-11-25": {
+      "Direto / sem referência identificada": 3
+    },
+    "2026-11-26": {
+      "Direto / sem referência identificada": 3,
+      "Pesquisa orgânica": 2
+    },
+    "2026-11-29": {
+      "Direto / sem referência identificada": 7,
+      "Pesquisa orgânica": 1
+    },
+    "2026-11-30": {
+      "Direto / sem referência identificada": 20,
+      "Pesquisa orgânica": 6,
+      "Materiais de divulgação": 1,
+      "Agregador de links (bio de redes sociais)": 1
+    },
+    "2026-12-01": {
+      "Direto / sem referência identificada": 9,
+      "Pesquisa orgânica": 2
+    },
+    "2026-12-02": {
+      "Direto / sem referência identificada": 1
+    },
+    "2026-12-03": {
+      "Direto / sem referência identificada": 32,
+      "Pesquisa orgânica": 7
+    },
+    "2026-12-04": {
+      "Direto / sem referência identificada": 11,
+      "Pesquisa orgânica": 1
+    }
+  },
+  "utm": {
+    "utmSource": {},
+    "utmMedium": {},
+    "utmCampaign": {},
+    "utmContent": {},
+    "utmTerm": {}
+  },
+  "dispositivos": [
+    {
+      "categoria": "Computador",
+      "codigo": "desktop",
+      "visualizacoes": 214,
+      "visitantes_unicos": 74,
+      "participacao_pct": 70.4
+    },
+    {
+      "categoria": "Celular",
+      "codigo": "mobile",
+      "visualizacoes": 82,
+      "visitantes_unicos": 47,
+      "participacao_pct": 27.0
+    },
+    {
+      "categoria": "Não identificado",
+      "codigo": "",
+      "visualizacoes": 6,
+      "visitantes_unicos": 5,
+      "participacao_pct": 2.0
+    },
+    {
+      "categoria": "Tablet",
+      "codigo": "tablet",
+      "visualizacoes": 2,
+      "visitantes_unicos": 1,
+      "participacao_pct": 0.7
+    }
+  ],
+  "dispositivos_por_dia": {
+    "2026-11-05": {
+      "Computador": 6,
+      "Celular": 2
+    },
+    "2026-11-06": {
+      "Celular": 2,
+      "Computador": 1
+    },
+    "2026-11-07": {
+      "Não identificado": 3,
+      "Celular": 1
+    },
+    "2026-11-08": {
+      "Celular": 2,
+      "Computador": 1
+    },
+    "2026-11-09": {
+      "Computador": 36,
+      "Celular": 13
+    },
+    "2026-11-10": {
+      "Computador": 8,
+      "Celular": 4,
+      "Não identificado": 3
+    },
+    "2026-11-11": {
+      "Computador": 11
+    },
+    "2026-11-12": {
+      "Computador": 28,
+      "Celular": 6
+    },
+    "2026-11-13": {
+      "Computador": 13,
+      "Celular": 6,
+      "Tablet": 2
+    },
+    "2026-11-14": {
+      "Computador": 3,
+      "Celular": 1
+    },
+    "2026-11-16": {
+      "Computador": 13,
+      "Celular": 1
+    },
+    "2026-11-17": {
+      "Computador": 7,
+      "Celular": 1
+    },
+    "2026-11-18": {
+      "Celular": 12,
+      "Computador": 2
+    },
+    "2026-11-19": {
+      "Computador": 2,
+      "Celular": 2
+    },
+    "2026-11-20": {
+      "Computador": 2
+    },
+    "2026-11-22": {
+      "Computador": 1
+    },
+    "2026-11-24": {
+      "Celular": 2
+    },
+    "2026-11-25": {
+      "Celular": 2,
+      "Computador": 1
+    },
+    "2026-11-26": {
+      "Computador": 5
+    },
+    "2026-11-29": {
+      "Computador": 6,
+      "Celular": 2
+    },
+    "2026-11-30": {
+      "Computador": 22,
+      "Celular": 6
+    },
+    "2026-12-01": {
+      "Celular": 10,
+      "Computador": 1
+    },
+    "2026-12-02": {
+      "Computador": 1
+    },
+    "2026-12-03": {
+      "Computador": 34,
+      "Celular": 5
+    },
+    "2026-12-04": {
+      "Computador": 10,
+      "Celular": 2
+    }
+  },
+  "paginas_por_dia": {
+    "2026-11-05": {
+      "Página inicial": 4,
+      "Página principal do blog": 3,
+      "Artigos do blog (somados)": 1
+    },
+    "2026-11-06": {
+      "Página inicial": 2,
+      "Ingressos": 1
+    },
+    "2026-11-07": {
+      "Artigos do blog (somados)": 3,
+      "Ingressos": 1
+    },
+    "2026-11-08": {
+      "Página inicial": 3
+    },
+    "2026-11-09": {
+      "Artigos do blog (somados)": 16,
+      "Página inicial": 14,
+      "Página principal do blog": 11,
+      "Programação": 3,
+      "Galeria": 2,
+      "Sobre": 2,
+      "Ingressos": 1
+    },
+    "2026-11-10": {
+      "Página inicial": 7,
+      "Página principal do blog": 3,
+      "Ingressos": 2,
+      "Galeria": 1,
+      "Programação": 1,
+      "Sobre": 1
+    },
+    "2026-11-11": {
+      "Página inicial": 7,
+      "Patrocinadores": 3,
+      "Sobre": 1
+    },
+    "2026-11-12": {
+      "Página inicial": 14,
+      "Programação": 4,
+      "Artigos do blog (somados)": 3,
+      "Galeria": 3,
+      "Patrocinadores": 3,
+      "Sobre": 3,
+      "Página principal do blog": 1,
+      "Contato": 1,
+      "Dúvidas frequentes": 1,
+      "Ingressos": 1
+    },
+    "2026-11-13": {
+      "Página inicial": 12,
+      "Galeria": 6,
+      "Ingressos": 1,
+      "Programação": 1,
+      "Sobre": 1
+    },
+    "2026-11-14": {
+      "Página inicial": 2,
+      "Patrocinadores": 2
+    },
+    "2026-11-15": {},
+    "2026-11-16": {
+      "Página inicial": 9,
+      "Programação": 2,
+      "Artigos do blog (somados)": 1,
+      "Patrocinadores": 1,
+      "Sobre": 1
+    },
+    "2026-11-17": {
+      "Página inicial": 5,
+      "Galeria": 1,
+      "Ingressos": 1,
+      "Programação": 1
+    },
+    "2026-11-18": {
+      "Página inicial": 5,
+      "Artigos do blog (somados)": 4,
+      "Página principal do blog": 3,
+      "Ingressos": 1,
+      "Sobre": 1
+    },
+    "2026-11-19": {
+      "Página inicial": 3,
+      "Artigos do blog (somados)": 1
+    },
+    "2026-11-20": {
+      "Página inicial": 1,
+      "Página principal do blog": 1
+    },
+    "2026-11-21": {},
+    "2026-11-22": {
+      "Página inicial": 1
+    },
+    "2026-11-23": {},
+    "2026-11-24": {
+      "Página inicial": 2
+    },
+    "2026-11-25": {
+      "Página inicial": 1,
+      "Página principal do blog": 1,
+      "Artigos do blog (somados)": 1
+    },
+    "2026-11-26": {
+      "Página inicial": 4,
+      "Programação": 1
+    },
+    "2026-11-27": {},
+    "2026-11-28": {},
+    "2026-11-29": {
+      "Artigos do blog (somados)": 4,
+      "Página inicial": 2,
+      "Página principal do blog": 2
+    },
+    "2026-11-30": {
+      "Página inicial": 7,
+      "Sobre": 5,
+      "Página principal do blog": 4,
+      "Artigos do blog (somados)": 3,
+      "Patrocinadores": 3,
+      "Programação": 3,
+      "Galeria": 2,
+      "Contato": 1
+    },
+    "2026-12-01": {
+      "Artigos do blog (somados)": 6,
+      "Página inicial": 2,
+      "Sobre": 2,
+      "Patrocinadores": 1
+    },
+    "2026-12-02": {
+      "Página inicial": 1
+    },
+    "2026-12-03": {
+      "Página inicial": 14,
+      "Sobre": 9,
+      "Galeria": 4,
+      "Programação": 3,
+      "Página principal do blog": 2,
+      "Artigos do blog (somados)": 2,
+      "Ingressos": 2,
+      "Patrocinadores": 2,
+      "Dúvidas frequentes": 1
+    },
+    "2026-12-04": {
+      "Página inicial": 5,
+      "Artigos do blog (somados)": 2,
+      "Programação": 2,
+      "Sobre": 2,
+      "Ingressos": 1
+    }
+  },
+  "sistemas": [
+    {
+      "categoria": "Windows",
+      "codigo": "Windows",
+      "visualizacoes": 177,
+      "visitantes_unicos": 60,
+      "participacao_pct": 58.2
+    },
+    {
+      "categoria": "iOS",
+      "codigo": "iOS",
+      "visualizacoes": 63,
+      "visitantes_unicos": 36,
+      "participacao_pct": 20.7
+    },
+    {
+      "categoria": "Android",
+      "codigo": "Android",
+      "visualizacoes": 21,
+      "visitantes_unicos": 12,
+      "participacao_pct": 6.9
+    },
+    {
+      "categoria": "Mac",
+      "codigo": "Mac",
+      "visualizacoes": 19,
+      "visitantes_unicos": 8,
+      "participacao_pct": 6.2
+    },
+    {
+      "categoria": "GNU/Linux",
+      "codigo": "GNU/Linux",
+      "visualizacoes": 13,
+      "visitantes_unicos": 4,
+      "participacao_pct": 4.3
+    },
+    {
+      "categoria": "Não identificado",
+      "codigo": "",
+      "visualizacoes": 6,
+      "visitantes_unicos": 5,
+      "participacao_pct": 2.0
+    },
+    {
+      "categoria": "Chrome OS",
+      "codigo": "Chrome OS",
+      "visualizacoes": 5,
+      "visitantes_unicos": 2,
+      "participacao_pct": 1.6
+    }
+  ],
+  "navegadores": [
+    {
+      "categoria": "Chrome",
+      "codigo": "Chrome",
+      "visualizacoes": 199,
+      "visitantes_unicos": 67,
+      "participacao_pct": 65.5
+    },
+    {
+      "categoria": "Mobile Safari",
+      "codigo": "Mobile Safari",
+      "visualizacoes": 55,
+      "visitantes_unicos": 32,
+      "participacao_pct": 18.1
+    },
+    {
+      "categoria": "Chrome Mobile",
+      "codigo": "Chrome Mobile",
+      "visualizacoes": 17,
+      "visitantes_unicos": 9,
+      "participacao_pct": 5.6
+    },
+    {
+      "categoria": "Safari",
+      "codigo": "Safari",
+      "visualizacoes": 12,
+      "visitantes_unicos": 4,
+      "participacao_pct": 3.9
+    },
+    {
+      "categoria": "Não identificado",
+      "codigo": "",
+      "visualizacoes": 6,
+      "visitantes_unicos": 5,
+      "participacao_pct": 2.0
+    },
+    {
+      "categoria": "Instagram App",
+      "codigo": "Instagram App",
+      "visualizacoes": 6,
+      "visitantes_unicos": 2,
+      "participacao_pct": 2.0
+    },
+    {
+      "categoria": "Microsoft Edge",
+      "codigo": "Microsoft Edge",
+      "visualizacoes": 4,
+      "visitantes_unicos": 3,
+      "participacao_pct": 1.3
+    },
+    {
+      "categoria": "Chrome Mobile iOS",
+      "codigo": "Chrome Mobile iOS",
+      "visualizacoes": 2,
+      "visitantes_unicos": 2,
+      "participacao_pct": 0.7
+    },
+    {
+      "categoria": "Facebook",
+      "codigo": "Facebook",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_pct": 0.3
+    },
+    {
+      "categoria": "Opera",
+      "codigo": "Opera",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_pct": 0.3
+    },
+    {
+      "categoria": "Samsung Browser",
+      "codigo": "Samsung Browser",
+      "visualizacoes": 1,
+      "visitantes_unicos": 1,
+      "participacao_pct": 0.3
+    }
+  ],
+  "paises": [
+    {
+      "categoria": "Brasil",
+      "codigo": "BR",
+      "visualizacoes": 289,
+      "visitantes_unicos": 114,
+      "participacao_pct": 95.1
+    },
+    {
+      "categoria": "Estados Unidos",
+      "codigo": "US",
+      "visualizacoes": 12,
+      "visitantes_unicos": 10,
+      "participacao_pct": 3.9
+    },
+    {
+      "categoria": "Outros (3 países)",
+      "codigo": "*",
+      "visualizacoes": 3,
+      "visitantes_unicos": 3,
+      "participacao_pct": 1.0
+    }
+  ],
+  "periodos_evento": [
+    {
+      "periodo": "Divulgação (antes do evento)",
+      "inicio": "2026-09-19",
+      "fim": "2026-10-18",
+      "dias_no_periodo": 30,
+      "dias_com_dados": 0,
+      "cobertura_pct": 0.0,
+      "visualizacoes_observadas": null,
+      "media_diaria_visualizacoes": null,
+      "situacao": "Indisponível: números apagados após 31 dias"
+    },
+    {
+      "periodo": "Durante o evento",
+      "inicio": "2026-10-19",
+      "fim": "2026-10-23",
+      "dias_no_periodo": 5,
+      "dias_com_dados": 0,
+      "cobertura_pct": 0.0,
+      "visualizacoes_observadas": null,
+      "media_diaria_visualizacoes": null,
+      "situacao": "Indisponível: números apagados após 31 dias"
+    },
+    {
+      "periodo": "Depois do evento",
+      "inicio": "2026-10-24",
+      "fim": "2026-12-04",
+      "dias_no_periodo": 42,
+      "dias_com_dados": 30,
+      "cobertura_pct": 71.4,
+      "visualizacoes_observadas": 304,
+      "media_diaria_visualizacoes": 10.13,
+      "situacao": "Parcialmente disponível"
+    }
+  ],
+  "requisicoes_24h": {
+    "total": 365,
+    "por_tipo": [
+      {
+        "tipo": "Páginas públicas",
+        "requisicoes": 158,
+        "participacao_pct": 43.3
+      },
+      {
+        "tipo": "Scripts",
+        "requisicoes": 80,
+        "participacao_pct": 21.9
+      },
+      {
+        "tipo": "Imagens",
+        "requisicoes": 57,
+        "participacao_pct": 15.6
+      },
+      {
+        "tipo": "robots.txt / sitemap / llms.txt",
+        "requisicoes": 25,
+        "participacao_pct": 6.8
+      },
+      {
+        "tipo": "Página 404",
+        "requisicoes": 13,
+        "participacao_pct": 3.6
+      },
+      {
+        "tipo": "Coleta do Vercel Analytics",
+        "requisicoes": 12,
+        "participacao_pct": 3.3
+      },
+      {
+        "tipo": "Fontes",
+        "requisicoes": 9,
+        "participacao_pct": 2.5
+      },
+      {
+        "tipo": "Folhas de estilo",
+        "requisicoes": 7,
+        "participacao_pct": 1.9
+      },
+      {
+        "tipo": "APIs",
+        "requisicoes": 3,
+        "participacao_pct": 0.8
+      },
+      {
+        "tipo": "Rotas administrativas",
+        "requisicoes": 1,
+        "participacao_pct": 0.3
+      }
+    ],
+    "por_categoria_robo": [
+      {
+        "categoria": "Sem classificação de robô",
+        "codigo": "(vazio)",
+        "requisicoes": 124,
+        "participacao_pct": 34.0
+      },
+      {
+        "categoria": "Não determinado (unknown)",
+        "codigo": "unknown",
+        "requisicoes": 105,
+        "participacao_pct": 28.8
+      },
+      {
+        "categoria": "Rastreador de IA",
+        "codigo": "ai_crawler",
+        "requisicoes": 88,
+        "participacao_pct": 24.1
+      },
+      {
+        "categoria": "Assistente de IA",
+        "codigo": "ai_assistant",
+        "requisicoes": 30,
+        "participacao_pct": 8.2
+      },
+      {
+        "categoria": "Rastreador de buscador",
+        "codigo": "search_engine_crawler",
+        "requisicoes": 14,
+        "participacao_pct": 3.8
+      },
+      {
+        "categoria": "Gerador de prévia de link",
+        "codigo": "preview",
+        "requisicoes": 2,
+        "participacao_pct": 0.5
+      },
+      {
+        "categoria": "Ferramenta de SEO",
+        "codigo": "search_engine_optimization",
+        "requisicoes": 2,
+        "participacao_pct": 0.5
+      }
+    ],
+    "por_hostname": [
+      {
+        "hostname": "www.fecapcases.com.br",
+        "requisicoes": 305
+      },
+      {
+        "hostname": "fecapcases.com.br",
+        "requisicoes": 60
+      }
+    ],
+    "rotas_top": [
+      {
+        "rota": "/",
+        "requisicoes": 73,
+        "tipo": "Páginas públicas"
+      },
+      {
+        "rota": "/robots.txt",
+        "requisicoes": 21,
+        "tipo": "robots.txt / sitemap / llms.txt"
+      },
+      {
+        "rota": "/blog/[slug]",
+        "requisicoes": 16,
+        "tipo": "Páginas públicas"
+      },
+      {
+        "rota": "/logos/faixa.png",
+        "requisicoes": 16,
+        "tipo": "Imagens"
+      },
+      {
+        "rota": "/fecap-cases-logo.png",
+        "requisicoes": 14,
+        "tipo": "Imagens"
+      },
+      {
+        "rota": "/404",
+        "requisicoes": 13,
+        "tipo": "Página 404"
+      },
+      {
+        "rota": "/268e9e917dddb800/view",
+        "requisicoes": 12,
+        "tipo": "Coleta do Vercel Analytics"
+      },
+      {
+        "rota": "/logos/logo_direcoes.svg",
+        "requisicoes": 12,
+        "tipo": "Imagens"
+      },
+      {
+        "rota": "/_next/static/immutable/chunks/32v70pic0dpz-.js",
+        "requisicoes": 8,
+        "tipo": "Scripts"
+      },
+      {
+        "rota": "/ingressos",
+        "requisicoes": 8,
+        "tipo": "Páginas públicas"
+      },
+      {
+        "rota": "/_next/static/immutable/chunks/07fxe9-pf34iv.js",
+        "requisicoes": 7,
+        "tipo": "Scripts"
+      },
+      {
+        "rota": "/_next/static/immutable/chunks/2_0hy8etwfgdl.js",
+        "requisicoes": 7,
+        "tipo": "Scripts"
+      },
+      {
+        "rota": "/_next/static/immutable/chunks/36embnse28xw8.js",
+        "requisicoes": 7,
+        "tipo": "Scripts"
+      },
+      {
+        "rota": "/_next/static/immutable/chunks/43hen2wzw-il1.js",
+        "requisicoes": 7,
+        "tipo": "Scripts"
+      },
+      {
+        "rota": "/blog",
+        "requisicoes": 7,
+        "tipo": "Páginas públicas"
+      },
+      {
+        "rota": "/icon.svg",
+        "requisicoes": 7,
+        "tipo": "Imagens"
+      },
+      {
+        "rota": "/sobre",
+        "requisicoes": 7,
+        "tipo": "Páginas públicas"
+      },
+      {
+        "rota": "/_next/static/immutable/chunks/17tuxysuvqwd2.js",
+        "requisicoes": 6,
+        "tipo": "Scripts"
+      },
+      {
+        "rota": "/_next/static/immutable/chunks/3i_us7z2yr3ai.js",
+        "requisicoes": 6,
+        "tipo": "Scripts"
+      },
+      {
+        "rota": "/_next/static/immutable/chunks/3i-4nyg_gftfy.js",
+        "requisicoes": 6,
+        "tipo": "Scripts"
+      },
+      {
+        "rota": "/galeria",
+        "requisicoes": 6,
+        "tipo": "Páginas públicas"
+      },
+      {
+        "rota": "/programacao",
+        "requisicoes": 6,
+        "tipo": "Páginas públicas"
+      },
+      {
+        "rota": "/_next/static/immutable/media/e94b8ab81811a983-s.p.2my4drvc0bavc.woff2",
+        "requisicoes": 5,
+        "tipo": "Fontes"
+      },
+      {
+        "rota": "/268e9e917dddb800/script.js",
+        "requisicoes": 5,
+        "tipo": "Scripts"
+      },
+      {
+        "rota": "/patrocinadores",
+        "requisicoes": 5,
+        "tipo": "Páginas públicas"
+      }
+    ]
+  },
+  "github": {
+    "repo": {
+      "createdAt": "2026-09-18T18:59:29Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "diskUsage": 4745,
+      "forkCount": 0,
+      "homepageUrl": "https://fecap-cases-2026-nucleo-techs-projects.vercel.app",
+      "name": "fecap-cases-2026",
+      "pushedAt": "2026-10-21T17:24:34Z",
+      "stargazerCount": 0,
+      "updatedAt": "2026-10-21T17:24:39Z",
+      "url": "https://github.com/NucleoTechFecap/fecap-cases-2026",
+      "visibility": "PUBLIC",
+      "watchers": {
+        "totalCount": 0
+      }
+    },
+    "views": {
+      "count": 5,
+      "uniques": 1,
+      "views": [
+        {
+          "timestamp": "2026-11-21T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-22T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-23T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-24T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-25T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-26T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-27T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-28T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-29T00:00:00Z",
+          "count": 5,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-11-30T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-01T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-02T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-03T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        }
+      ]
+    },
+    "clones": {
+      "count": 8,
+      "uniques": 6,
+      "clones": [
+        {
+          "timestamp": "2026-11-21T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-22T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-23T00:00:00Z",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-11-24T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-25T00:00:00Z",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-11-26T00:00:00Z",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-11-27T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-28T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-11-29T00:00:00Z",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-11-30T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-01T00:00:00Z",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-02T00:00:00Z",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-03T00:00:00Z",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        }
+      ]
+    },
+    "referrers": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "paths": [
+      {
+        "path": "/NucleoTechFecap/fecap-cases-2026/tree/main/components",
+        "title": "/tree/main/components",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "path": "/NucleoTechFecap/fecap-cases-2026",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/NucleoTechFecap/fecap-cases-2026/tree/main",
+        "title": "/tree/main",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/NucleoTechFecap/fecap-cases-2026/tree/main/components/blog",
+        "title": "/tree/main/components/blog",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "pull_requests": [
+      {
+        "createdAt": "2026-10-21T17:17:24Z",
+        "mergedAt": "2026-10-21T17:24:35Z",
+        "number": 3,
+        "state": "MERGED",
+        "title": "feat: atualização da galeria Fecap Cases"
+      },
+      {
+        "createdAt": "2026-09-19T23:08:17Z",
+        "mergedAt": "2026-09-19T23:09:17Z",
+        "number": 2,
+        "state": "MERGED",
+        "title": "feat: painel controla todas as páginas internas do site"
+      },
+      {
+        "createdAt": "2026-09-19T01:31:00Z",
+        "mergedAt": "2026-09-19T18:06:43Z",
+        "number": 1,
+        "state": "MERGED",
+        "title": "chore: migra para Next.js 16.3.5 e React 19.3"
+      }
+    ],
+    "contribuidores": 1,
+    "commits_main": 18,
+    "linguagens": {
+      "TypeScript": 587237,
+      "CSS": 88933,
+      "PLpgSQL": 32483,
+      "JavaScript": 292
+    }
+  },
+  "supabase": {
+    "tabelas_restritas_http": {
+      "contact_submissions": 401,
+      "profiles": 401,
+      "landing_audit_logs": 401,
+      "landing_versions": 401,
+      "landing_pages": 401,
+      "landing_assets": 401
+    },
+    "publicacoes": 15,
+    "tabelas_public": [
+      "blog_categories",
+      "blog_post_tags",
+      "blog_posts",
+      "blog_tags",
+      "contact_submissions",
+      "landing_assets",
+      "landing_audit_logs",
+      "landing_pages",
+      "landing_versions",
+      "profiles"
+    ]
+  },
+  "repositorio": {
+    "commits_total": 26,
+    "ocorrencias_analytics": [
+      "app/layout.tsx:3:import { Analytics } from \"@vercel/analytics/next\";",
+      "package.json:22:    \"@vercel/analytics\": \"^2.0.1\","
+    ],
+    "commits_vercel_analytics": [
+      {
+        "sha": "a5fe8dd",
+        "data": "2026-09-19T15:03:38-03:00",
+        "mensagem": "feat: Vercel Analytics no layout raiz"
+      },
+      {
+        "sha": "da40fea",
+        "data": "2026-09-19T15:03:38-03:00",
+        "mensagem": "feat: Vercel Analytics no layout raiz"
+      }
+    ],
+    "arquivos_env_versionados": [
+      ".env.example"
+    ],
+    "deployments": [
+      {
+        "id": "dpl_4RpRDqCddPHLqakNXRhm5toor7kS",
+        "alvo": "production",
+        "estado": "READY",
+        "criado_em_ms": 1792603477891,
+        "url": "fecap-cases-2026-imwfqae2y-nucleo-techs-projects.vercel.app",
+        "commit": "078333c",
+        "branch": "main"
+      },
+      {
+        "id": "dpl_BYQF18NHKp9CuPFr8M15i2XeBfo3",
+        "alvo": "preview",
+        "estado": "READY",
+        "criado_em_ms": 1792603009689,
+        "url": "fecap-cases-2026-cw5u9mv1e-nucleo-techs-projects.vercel.app",
+        "commit": "6050a4e",
+        "branch": "feat/galeria-drive"
+      },
+      {
+        "id": "dpl_EWjULSjCFrWxaqcCxDV3cYdFgLGJ",
+        "alvo": "production",
+        "estado": "READY",
+        "criado_em_ms": 1791248739250,
+        "url": "fecap-cases-2026-31llmvu99-nucleo-techs-projects.vercel.app",
+        "commit": "4144b66",
+        "branch": "main"
+      },
+      {
+        "id": "dpl_HMzS5DTje57QPutU9cHRYjLSHuxn",
+        "alvo": "production",
+        "estado": "READY",
+        "criado_em_ms": 1789859360043,
+        "url": "fecap-cases-2026-873jdtss1-nucleo-techs-projects.vercel.app",
+        "commit": "3df1d98",
+        "branch": "main"
+      }
+    ]
+  },
+  "validacoes": [
+    {
+      "verificacao": "Soma da série horária (consultas diárias) = total do período (views públicas)",
+      "esperado": 304,
+      "obtido": 304,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Granularidade horária efetivamente respeitada pela API em todos os dias",
+      "esperado": true,
+      "obtido": true,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Soma diária por rota = série diária",
+      "esperado": 304,
+      "obtido": 304,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Views públicas + admin = views de todas as rotas",
+      "esperado": 347,
+      "obtido": 347,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Soma das rotas = total de todas as rotas",
+      "esperado": 347,
+      "obtido": 347,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Soma por dispositivo = total público",
+      "esperado": 304,
+      "obtido": 304,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Soma por origem = total público",
+      "esperado": 304,
+      "obtido": 304,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Soma por país = total público",
+      "esperado": 304,
+      "obtido": 304,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Consultas agregadas por semana somadas = total público (tolerância 1%)",
+      "esperado": 304,
+      "obtido": 306,
+      "ok": true,
+      "nota": "Divergência pequena entre consultas distintas da API; relatórios usam a série horária"
+    },
+    {
+      "verificacao": "Consultas agregadas por mês somadas = total público (tolerância 1%)",
+      "esperado": 304,
+      "obtido": 307,
+      "ok": true,
+      "nota": "Divergência pequena entre consultas distintas da API; relatórios usam a série horária"
+    },
+    {
+      "verificacao": "Visitantes do período <= soma dos visitantes diários",
+      "esperado": "<= 129",
+      "obtido": 127,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Visitantes de cada semana <= visitantes do período",
+      "esperado": "<= 127",
+      "obtido": 49,
+      "ok": true,
+      "nota": ""
+    },
+    {
+      "verificacao": "Ambiente: 100% produção (páginas públicas)",
+      "esperado": 304,
+      "obtido": 304,
+      "ok": true,
+      "nota": ""
+    }
+  ],
+  "status_coleta_vercel": {
+    "wa_total_todas_views": "ok",
+    "wa_total_todas_visitantes": "ok",
+    "wa_total_admin_views": "ok",
+    "wa_total_admin_visitantes": "ok",
+    "wa_pageviews_periodo": "ok",
+    "wa_visitantes_periodo": "ok",
+    "wa_por_dia": "ok",
+    "wa_por_semana": "ok",
+    "wa_por_mes": "ok",
+    "wa_dim_route_views": "ok",
+    "wa_dim_route_visitantes": "ok",
+    "wa_dim_requestPath_views": "ok",
+    "wa_dim_requestPath_visitantes": "ok",
+    "wa_dim_requestHostname_views": "ok",
+    "wa_dim_requestHostname_visitantes": "ok",
+    "wa_dim_referrerHostname_views": "ok",
+    "wa_dim_referrerHostname_visitantes": "ok",
+    "wa_dim_country_views": "ok",
+    "wa_dim_country_visitantes": "ok",
+    "wa_dim_deviceType_views": "ok",
+    "wa_dim_deviceType_visitantes": "ok",
+    "wa_dim_osName_views": "ok",
+    "wa_dim_osName_visitantes": "ok",
+    "wa_dim_browserName_views": "ok",
+    "wa_dim_browserName_visitantes": "ok",
+    "wa_dim_utmSource_views": "ok",
+    "wa_dim_utmSource_visitantes": "ok",
+    "wa_dim_utmMedium_views": "ok",
+    "wa_dim_utmMedium_visitantes": "ok",
+    "wa_dim_utmCampaign_views": "ok",
+    "wa_dim_utmCampaign_visitantes": "ok",
+    "wa_dim_utmContent_views": "ok",
+    "wa_dim_utmContent_visitantes": "ok",
+    "wa_dim_utmTerm_views": "ok",
+    "wa_dim_utmTerm_visitantes": "ok",
+    "wa_dim_environment_views": "ok",
+    "wa_dim_environment_visitantes": "ok",
+    "wa_dim_botStatus_views": "ok",
+    "wa_dim_botStatus_visitantes": "ok",
+    "wa_dim_route_x_referrer_views": "ok",
+    "wa_dim_route_x_device_views": "ok",
+    "wa_eventos_personalizados": "erro: Accessing Analytics custom events requires an Enterprise or Pro plan.",
+    "speed_insights_lcp_7d": "erro: A subscription to Speed Insights Plus is required",
+    "wa_historico_completo_teste": "erro: The hobby plan grants access to the latest 31 days of Web Analytics data.",
+    "obs_requisicoes_30d_teste": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_total": "ok",
+    "obs_requisicoes_24h_httpStatus": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_pathType": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_cacheResult": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_botCategory": "ok",
+    "obs_requisicoes_24h_requestHostname": "ok",
+    "obs_requisicoes_24h_environment": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_route": "ok",
+    "obs_requisicoes_24h_requestMethod": "erro: Observability Plus is required for this query.",
+    "obs_funcoes_24h_status": "erro: Observability Plus is required for function invocations that start more than 30 minutes ago.",
+    "obs_funcoes_24h_duracao": "erro: Observability Plus is required for function invocations that start more than 30 minutes ago.",
+    "obs_funcoes_24h_duracao_p95": "erro: Observability Plus is required for function invocations that start more than 30 minutes ago.",
+    "obs_ttfb_24h_p75": "erro: Observability Plus is required for function invocations that start more than 30 minutes ago.",
+    "obs_transferencia_24h": "erro: Observability Plus is required for this query.",
+    "obs_ai_crawlers_24h": "erro: Observability Plus is required for this query."
+  }
+}

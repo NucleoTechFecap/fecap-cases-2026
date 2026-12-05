@@ -1,0 +1,1065 @@
+{
+  "auditoria": "Auditoria de Analytics — FECAP Cases 2026",
+  "responsavel": "NúcleoTech FECAP",
+  "versao_scripts": "1.0.0",
+  "execucao_inicio": "2026-12-05T21:18:46Z",
+  "execucao_fim": "2026-12-05T21:18:55Z",
+  "commit_auditado": "6050a4e0549bd8bbf7bcfb45ae9a07db77b3ce13",
+  "branch": "feat/galeria-drive",
+  "fuso": "America/Sao_Paulo",
+  "periodo_solicitado": {
+    "inicio": "2026-09-19",
+    "fim": "2026-12-05"
+  },
+  "periodo_disponivel": {
+    "inicio": "2026-11-05",
+    "fim": "2026-12-04",
+    "dias": 30
+  },
+  "evento": {
+    "inicio": "2026-10-19",
+    "fim": "2026-10-23",
+    "fonte": "Conteúdo publicado no CMS (get_published_landing) e lib/landing/defaults.ts"
+  },
+  "fontes": [
+    {
+      "fonte": "Vercel Web Analytics",
+      "status": "Parcialmente disponível",
+      "cobertura": "05/11/2026 a 04/12/2026 (30 dias completos, horário de Brasília)"
+    },
+    {
+      "fonte": "Vercel Observability (requisições)",
+      "status": "Parcialmente disponível",
+      "cobertura": "Últimas 24 horas (totais, robôs, rotas, domínio)"
+    },
+    {
+      "fonte": "Vercel Speed Insights",
+      "status": "Indisponível por limitação técnica",
+      "cobertura": "—"
+    },
+    {
+      "fonte": "Vercel — eventos personalizados",
+      "status": "Não coletada historicamente",
+      "cobertura": "—"
+    },
+    {
+      "fonte": "Vercel — projeto e deployments",
+      "status": "Disponível e verificada",
+      "cobertura": "Desde 18/09/2026"
+    },
+    {
+      "fonte": "Supabase (dados públicos)",
+      "status": "Parcialmente disponível",
+      "cobertura": "Estado atual"
+    },
+    {
+      "fonte": "Supabase (dados restritos)",
+      "status": "Indisponível por falta de autorização",
+      "cobertura": "—"
+    },
+    {
+      "fonte": "GitHub — tráfego do repositório",
+      "status": "Parcialmente disponível",
+      "cobertura": "Últimos 14 dias (21/11 a 04/12/2026)"
+    },
+    {
+      "fonte": "GitHub — histórico do repositório",
+      "status": "Disponível e verificada",
+      "cobertura": "Desde 18/09/2026"
+    },
+    {
+      "fonte": "Código-fonte",
+      "status": "Disponível e verificada",
+      "cobertura": "Commit auditado"
+    },
+    {
+      "fonte": "Google Analytics 4 / Tag Manager",
+      "status": "Não coletada historicamente",
+      "cobertura": "—"
+    },
+    {
+      "fonte": "Google Search Console",
+      "status": "Indisponível por falta de autorização",
+      "cobertura": "—"
+    },
+    {
+      "fonte": "Cloudflare / Clarity / Plausible / Umami / PostHog / Matomo",
+      "status": "Não aplicável",
+      "cobertura": "—"
+    }
+  ],
+  "status_etapas": {
+    "coleta": "não executada (modo offline/validação)",
+    "processamento": "concluída",
+    "graficos": "concluída",
+    "planilha": "concluída",
+    "relatorios_e_dashboard": "concluída",
+    "apresentacao": "concluída",
+    "evidencias": "concluída",
+    "validacao": "concluída"
+  },
+  "status_coleta_vercel": {
+    "wa_total_todas_views": "ok",
+    "wa_total_todas_visitantes": "ok",
+    "wa_total_admin_views": "ok",
+    "wa_total_admin_visitantes": "ok",
+    "wa_pageviews_periodo": "ok",
+    "wa_visitantes_periodo": "ok",
+    "wa_por_dia": "ok",
+    "wa_por_semana": "ok",
+    "wa_por_mes": "ok",
+    "wa_dim_route_views": "ok",
+    "wa_dim_route_visitantes": "ok",
+    "wa_dim_requestPath_views": "ok",
+    "wa_dim_requestPath_visitantes": "ok",
+    "wa_dim_requestHostname_views": "ok",
+    "wa_dim_requestHostname_visitantes": "ok",
+    "wa_dim_referrerHostname_views": "ok",
+    "wa_dim_referrerHostname_visitantes": "ok",
+    "wa_dim_country_views": "ok",
+    "wa_dim_country_visitantes": "ok",
+    "wa_dim_deviceType_views": "ok",
+    "wa_dim_deviceType_visitantes": "ok",
+    "wa_dim_osName_views": "ok",
+    "wa_dim_osName_visitantes": "ok",
+    "wa_dim_browserName_views": "ok",
+    "wa_dim_browserName_visitantes": "ok",
+    "wa_dim_utmSource_views": "ok",
+    "wa_dim_utmSource_visitantes": "ok",
+    "wa_dim_utmMedium_views": "ok",
+    "wa_dim_utmMedium_visitantes": "ok",
+    "wa_dim_utmCampaign_views": "ok",
+    "wa_dim_utmCampaign_visitantes": "ok",
+    "wa_dim_utmContent_views": "ok",
+    "wa_dim_utmContent_visitantes": "ok",
+    "wa_dim_utmTerm_views": "ok",
+    "wa_dim_utmTerm_visitantes": "ok",
+    "wa_dim_environment_views": "ok",
+    "wa_dim_environment_visitantes": "ok",
+    "wa_dim_botStatus_views": "ok",
+    "wa_dim_botStatus_visitantes": "ok",
+    "wa_dim_route_x_referrer_views": "ok",
+    "wa_dim_route_x_device_views": "ok",
+    "wa_eventos_personalizados": "erro: Accessing Analytics custom events requires an Enterprise or Pro plan.",
+    "speed_insights_lcp_7d": "erro: A subscription to Speed Insights Plus is required",
+    "wa_historico_completo_teste": "erro: The hobby plan grants access to the latest 31 days of Web Analytics data.",
+    "obs_requisicoes_30d_teste": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_total": "ok",
+    "obs_requisicoes_24h_httpStatus": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_pathType": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_cacheResult": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_botCategory": "ok",
+    "obs_requisicoes_24h_requestHostname": "ok",
+    "obs_requisicoes_24h_environment": "erro: Observability Plus is required for this query.",
+    "obs_requisicoes_24h_route": "ok",
+    "obs_requisicoes_24h_requestMethod": "erro: Observability Plus is required for this query.",
+    "obs_funcoes_24h_status": "erro: Observability Plus is required for function invocations that start more than 30 minutes ago.",
+    "obs_funcoes_24h_duracao": "erro: Observability Plus is required for function invocations that start more than 30 minutes ago.",
+    "obs_funcoes_24h_duracao_p95": "erro: Observability Plus is required for function invocations that start more than 30 minutes ago.",
+    "obs_ttfb_24h_p75": "erro: Observability Plus is required for function invocations that start more than 30 minutes ago.",
+    "obs_transferencia_24h": "erro: Observability Plus is required for this query.",
+    "obs_ai_crawlers_24h": "erro: Observability Plus is required for this query."
+  },
+  "validacoes_ok": true,
+  "achados_privacidade": [],
+  "limitacoes": [
+    "Retenção de 31 dias do Vercel Web Analytics (plano Hobby): os dados de 19/09 a 04/11/2026, que incluem a divulgação e a semana do evento (19 a 23/10/2026), expiraram e não podem ser recuperados pela API.",
+    "Os números desta auditoria representam somente o período de 05/11 a 04/12/2026, ou seja, uma fase pós-evento. Eles NÃO representam o alcance total da plataforma e não devem ser apresentados como tal.",
+    "Visitantes únicos da Vercel são estimados por um identificador anônimo diário; em períodos longos, a mesma pessoa pode ser contada mais de uma vez. O total de 30 dias é a contagem oficial da fonte, não um censo de pessoas.",
+    "Bloqueadores de anúncios e navegadores com proteção de rastreamento podem impedir o script de Analytics; os números são um piso, não um teto.",
+    "Acessos internos da equipe às páginas públicas não podem ser separados (não há marcação de tráfego interno); apenas as rotas /admin foram excluídas.",
+    "Origem de tráfego depende do referenciador enviado pelo navegador: 83,6% das visualizações chegaram sem referência e não podem ser atribuídas a um canal.",
+    "Não há instrumentação de eventos, conversões, sessões, tempo de permanência ou UTMs.",
+    "Requisições HTTP só estão disponíveis para as últimas 24 horas e sem código de status.",
+    "Dados restritos do Supabase (contatos, auditoria do CMS, usuários) não foram consultados por falta de credencial de leitura autorizada.",
+    "Consultas agregadas distintas da API podem divergir em até 1% (ex.: soma semanal 306 vs. série 304); os relatórios usam a série diária como base.",
+    "Métricas de tráfego do GitHub cobrem só 14 dias e não se relacionam com o site."
+  ],
+  "arquivos_gerados": [
+    {
+      "arquivo": "CHANGELOG.md",
+      "bytes": 867,
+      "integro": true
+    },
+    {
+      "arquivo": "CHECKLIST_AUDITORIA.md",
+      "bytes": 1712,
+      "integro": true
+    },
+    {
+      "arquivo": "MANIFESTO_AUDITORIA.json",
+      "bytes": 29653,
+      "integro": true
+    },
+    {
+      "arquivo": "README.md",
+      "bytes": 3130,
+      "integro": true
+    },
+    {
+      "arquivo": "RESUMO_EXECUTIVO.md",
+      "bytes": 1722,
+      "integro": true
+    },
+    {
+      "arquivo": "apresentacao/resultados-fecap-cases.pdf",
+      "bytes": 947738,
+      "integro": true
+    },
+    {
+      "arquivo": "apresentacao/resultados-fecap-cases.pptx",
+      "bytes": 1050222,
+      "integro": true
+    },
+    {
+      "arquivo": "consultas/supabase-readonly.sql",
+      "bytes": 3859,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/github/github.json",
+      "bytes": 8051,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/repositorio/repositorio.json",
+      "bytes": 6767,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/supabase/supabase_publico.json",
+      "bytes": 7455,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/_resumo_coleta.json",
+      "bytes": 3580,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_ai_crawlers_24h.json",
+      "bytes": 965,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_funcoes_24h_duracao.json",
+      "bytes": 1045,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_funcoes_24h_duracao_p95.json",
+      "bytes": 1045,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_funcoes_24h_status.json",
+      "bytes": 1046,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_24h_botCategory.json",
+      "bytes": 24087,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_24h_cacheResult.json",
+      "bytes": 989,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_24h_environment.json",
+      "bytes": 989,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_24h_httpStatus.json",
+      "bytes": 988,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_24h_pathType.json",
+      "bytes": 986,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_24h_requestHostname.json",
+      "bytes": 8024,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_24h_requestMethod.json",
+      "bytes": 991,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_24h_route.json",
+      "bytes": 251735,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_24h_total.json",
+      "bytes": 3050,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_requisicoes_30d_teste.json",
+      "bytes": 953,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_transferencia_24h.json",
+      "bytes": 964,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/obs_ttfb_24h_p75.json",
+      "bytes": 1032,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/projeto_vercel.json",
+      "bytes": 2122,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/speed_insights_lcp_7d.json",
+      "bytes": 763,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_botStatus_views.json",
+      "bytes": 25060,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_botStatus_visitantes.json",
+      "bytes": 27425,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_browserName_views.json",
+      "bytes": 290679,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_browserName_visitantes.json",
+      "bytes": 318406,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_country_views.json",
+      "bytes": 121693,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_country_visitantes.json",
+      "bytes": 134220,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_deviceType_views.json",
+      "bytes": 101724,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_deviceType_visitantes.json",
+      "bytes": 111665,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_environment_views.json",
+      "bytes": 27248,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_environment_visitantes.json",
+      "bytes": 29613,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_osName_views.json",
+      "bytes": 173104,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_osName_visitantes.json",
+      "bytes": 190645,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_referrerHostname_views.json",
+      "bytes": 191141,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_referrerHostname_visitantes.json",
+      "bytes": 208689,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_requestHostname_views.json",
+      "bytes": 29258,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_requestHostname_visitantes.json",
+      "bytes": 31623,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_requestPath_views.json",
+      "bytes": 743572,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_requestPath_visitantes.json",
+      "bytes": 796543,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_route_views.json",
+      "bytes": 515124,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_route_visitantes.json",
+      "bytes": 565479,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_route_x_device_views.json",
+      "bytes": 728173,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_route_x_referrer_views.json",
+      "bytes": 653888,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmCampaign_views.json",
+      "bytes": 25792,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmCampaign_visitantes.json",
+      "bytes": 28157,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmContent_views.json",
+      "bytes": 25608,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmContent_visitantes.json",
+      "bytes": 27973,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmMedium_views.json",
+      "bytes": 25424,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmMedium_visitantes.json",
+      "bytes": 27789,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmSource_views.json",
+      "bytes": 25424,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmSource_visitantes.json",
+      "bytes": 27789,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmTerm_views.json",
+      "bytes": 25056,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_dim_utmTerm_visitantes.json",
+      "bytes": 27421,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_eventos_personalizados.json",
+      "bytes": 765,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_historico_completo_teste.json",
+      "bytes": 578,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_pageviews_periodo.json",
+      "bytes": 20714,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_por_dia.json",
+      "bytes": 1103574,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_por_mes.json",
+      "bytes": 52325,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_por_semana.json",
+      "bytes": 59305,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_total_admin_views.json",
+      "bytes": 20701,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_total_admin_visitantes.json",
+      "bytes": 23267,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_total_todas_views.json",
+      "bytes": 20643,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_total_todas_visitantes.json",
+      "bytes": 23003,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/brutos-sanitizados/vercel/wa_visitantes_periodo.json",
+      "bytes": 23079,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/consolidados/consolidado.json",
+      "bytes": 61676,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/dicionario-de-dados.json",
+      "bytes": 1488,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/blog_artigos.csv",
+      "bytes": 3382,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/canais.csv",
+      "bytes": 352,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/comparativo_evento.csv",
+      "bytes": 421,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/diario.csv",
+      "bytes": 767,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/dispositivos.csv",
+      "bytes": 177,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/mapa_calor_dia_hora.csv",
+      "bytes": 486,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/mensal.csv",
+      "bytes": 214,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/navegadores.csv",
+      "bytes": 434,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/origens_referencia.csv",
+      "bytes": 504,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/paginas.csv",
+      "bytes": 2311,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/paises.csv",
+      "bytes": 150,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/requisicoes_24h_por_categoria_robo.csv",
+      "bytes": 361,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/requisicoes_24h_por_tipo.csv",
+      "bytes": 272,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/rotas_administrativas.csv",
+      "bytes": 264,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/semanal.csv",
+      "bytes": 383,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/sistemas_operacionais.csv",
+      "bytes": 248,
+      "integro": true
+    },
+    {
+      "arquivo": "dados/processados/validacoes.csv",
+      "bytes": 1104,
+      "integro": true
+    },
+    {
+      "arquivo": "dashboard/assets/fecap-cases-logo.png",
+      "bytes": 24958,
+      "integro": true
+    },
+    {
+      "arquivo": "dashboard/dashboard.js",
+      "bytes": 17454,
+      "integro": true
+    },
+    {
+      "arquivo": "dashboard/data.js",
+      "bytes": 43847,
+      "integro": true
+    },
+    {
+      "arquivo": "dashboard/data.json",
+      "bytes": 58343,
+      "integro": true
+    },
+    {
+      "arquivo": "dashboard/index.html",
+      "bytes": 5090,
+      "integro": true
+    },
+    {
+      "arquivo": "dashboard/styles.css",
+      "bytes": 4691,
+      "integro": true
+    },
+    {
+      "arquivo": "dashboard/textos.js",
+      "bytes": 2673,
+      "integro": true
+    },
+    {
+      "arquivo": "documentacao/fontes-de-dados.md",
+      "bytes": 2660,
+      "integro": true
+    },
+    {
+      "arquivo": "documentacao/glossario.md",
+      "bytes": 2990,
+      "integro": true
+    },
+    {
+      "arquivo": "documentacao/instrucoes-de-execucao.md",
+      "bytes": 1804,
+      "integro": true
+    },
+    {
+      "arquivo": "documentacao/metricas-indisponiveis.md",
+      "bytes": 3038,
+      "integro": true
+    },
+    {
+      "arquivo": "documentacao/permissoes-necessarias.md",
+      "bytes": 1066,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/LEIA-ME.json",
+      "bytes": 602,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/github/github.json",
+      "bytes": 8051,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/outras-fontes/repositorio-codigo-e-historico.json",
+      "bytes": 6767,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/supabase/supabase_publico.json",
+      "bytes": 7455,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/vercel/_resumo_coleta.json",
+      "bytes": 3580,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/vercel/obs_requisicoes_24h_httpStatus.json",
+      "bytes": 988,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/vercel/obs_requisicoes_30d_teste.json",
+      "bytes": 953,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/vercel/projeto_vercel.json",
+      "bytes": 2122,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/vercel/speed_insights_lcp_7d.json",
+      "bytes": 763,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/vercel/wa_eventos_personalizados.json",
+      "bytes": 765,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/vercel/wa_historico_completo_teste.json",
+      "bytes": 578,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/vercel/wa_total_todas_views.json",
+      "bytes": 20643,
+      "integro": true
+    },
+    {
+      "arquivo": "evidencias/vercel/wa_visitantes_periodo.json",
+      "bytes": 23079,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/indice.json",
+      "bytes": 8550,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/01-visualizacoes-diarias.png",
+      "bytes": 100344,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/02-visitantes-diarios.png",
+      "bytes": 94894,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/03-evolucao-semanal.png",
+      "bytes": 116857,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/04-evolucao-mensal.png",
+      "bytes": 101641,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/05-ranking-paginas.png",
+      "bytes": 196383,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/06-ranking-artigos.png",
+      "bytes": 274107,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/07-canais-aquisicao.png",
+      "bytes": 135388,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/08-dispositivos.png",
+      "bytes": 104957,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/09-navegadores.png",
+      "bytes": 198577,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/10-sistemas-operacionais.png",
+      "bytes": 142592,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/11-paises.png",
+      "bytes": 110680,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/12-cobertura-fases-evento.png",
+      "bytes": 162491,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/13-mapa-calor-dia-hora.png",
+      "bytes": 118311,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/15-requisicoes-http-24h.png",
+      "bytes": 190353,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/18-github-trafego.png",
+      "bytes": 96609,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/png/19-paginas-institucionais.png",
+      "bytes": 115997,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/01-visualizacoes-diarias.svg",
+      "bytes": 20309,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/02-visitantes-diarios.svg",
+      "bytes": 20670,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/03-evolucao-semanal.svg",
+      "bytes": 21023,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/04-evolucao-mensal.svg",
+      "bytes": 9927,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/05-ranking-paginas.svg",
+      "bytes": 17320,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/06-ranking-artigos.svg",
+      "bytes": 20169,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/07-canais-aquisicao.svg",
+      "bytes": 12790,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/08-dispositivos.svg",
+      "bytes": 11118,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/09-navegadores.svg",
+      "bytes": 16899,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/10-sistemas-operacionais.svg",
+      "bytes": 13185,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/11-paises.svg",
+      "bytes": 11584,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/12-cobertura-fases-evento.svg",
+      "bytes": 9539,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/13-mapa-calor-dia-hora.svg",
+      "bytes": 25743,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/15-requisicoes-http-24h.svg",
+      "bytes": 25639,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/18-github-trafego.svg",
+      "bytes": 17036,
+      "integro": true
+    },
+    {
+      "arquivo": "graficos/svg/19-paginas-institucionais.svg",
+      "bytes": 16103,
+      "integro": true
+    },
+    {
+      "arquivo": "importacoes/LEIA-ME.md",
+      "bytes": 647,
+      "integro": true
+    },
+    {
+      "arquivo": "logs/auditoria-sanitizada.log",
+      "bytes": 31561,
+      "integro": true
+    },
+    {
+      "arquivo": "planilhas/analytics-fecap-cases-2026.xlsx",
+      "bytes": 63406,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/diagnostico-analytics.md",
+      "bytes": 2073,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/limitacoes.md",
+      "bytes": 4668,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/metodologia.md",
+      "bytes": 5182,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/plano-de-melhorias.md",
+      "bytes": 6621,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/relatorio-executivo.docx",
+      "bytes": 1230322,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/relatorio-executivo.html",
+      "bytes": 1785506,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/relatorio-executivo.pdf",
+      "bytes": 1248787,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/relatorio-tecnico.html",
+      "bytes": 607683,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/relatorio-tecnico.md",
+      "bytes": 23106,
+      "integro": true
+    },
+    {
+      "arquivo": "relatorios/relatorio-tecnico.pdf",
+      "bytes": 696477,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/auditoria.py",
+      "bytes": 11344,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/coleta/coletar_complementares.py",
+      "bytes": 10729,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/coleta/coletar_vercel.py",
+      "bytes": 9673,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/coleta/importar_exportacoes.py",
+      "bytes": 2691,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/comum.py",
+      "bytes": 5575,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/geracao-relatorios/apresentacao.py",
+      "bytes": 14175,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/geracao-relatorios/blocos.py",
+      "bytes": 13154,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/geracao-relatorios/graficos.py",
+      "bytes": 19962,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/geracao-relatorios/planilha.py",
+      "bytes": 20382,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/geracao-relatorios/relatorios.py",
+      "bytes": 44091,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/geracao-relatorios/textos.py",
+      "bytes": 26735,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/processamento/processar.py",
+      "bytes": 30169,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/requirements.txt",
+      "bytes": 172,
+      "integro": true
+    },
+    {
+      "arquivo": "scripts/validacao/validar.py",
+      "bytes": 4205,
+      "integro": true
+    }
+  ]
+}

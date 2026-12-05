@@ -1,0 +1,332 @@
+{
+  "coletado_em": "2026-12-05T20:38:56Z",
+  "repositorio": "NucleoTechFecap/fecap-cases-2026",
+  "repo": {
+    "createdAt": "2026-09-18T18:59:29Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "diskUsage": 4745,
+    "forkCount": 0,
+    "homepageUrl": "https://fecap-cases-2026-nucleo-techs-projects.vercel.app",
+    "name": "fecap-cases-2026",
+    "pushedAt": "2026-10-21T17:24:34Z",
+    "stargazerCount": 0,
+    "updatedAt": "2026-10-21T17:24:39Z",
+    "url": "https://github.com/NucleoTechFecap/fecap-cases-2026",
+    "visibility": "PUBLIC",
+    "watchers": {
+      "totalCount": 0
+    }
+  },
+  "trafego_views": {
+    "count": 5,
+    "uniques": 1,
+    "views": [
+      {
+        "timestamp": "2026-11-21T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-22T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-23T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-24T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-25T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-26T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-27T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-29T00:00:00Z",
+        "count": 5,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-11-30T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-01T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-02T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-03T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-04T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      }
+    ]
+  },
+  "trafego_clones": {
+    "count": 8,
+    "uniques": 6,
+    "clones": [
+      {
+        "timestamp": "2026-11-21T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-22T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-23T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-11-24T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-25T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-11-26T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-11-27T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-11-29T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-11-30T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-01T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-02T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-03T00:00:00Z",
+        "count": 2,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-04T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      }
+    ]
+  },
+  "trafego_popular_referrers": [
+    {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "trafego_popular_paths": [
+    {
+      "path": "/NucleoTechFecap/fecap-cases-2026/tree/main/components",
+      "title": "/tree/main/components",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/NucleoTechFecap/fecap-cases-2026",
+      "title": "Overview",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/NucleoTechFecap/fecap-cases-2026/tree/main",
+      "title": "/tree/main",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/NucleoTechFecap/fecap-cases-2026/tree/main/components/blog",
+      "title": "/tree/main/components/blog",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "pull_requests": [
+    {
+      "createdAt": "2026-10-21T17:17:24Z",
+      "mergedAt": "2026-10-21T17:24:35Z",
+      "number": 3,
+      "state": "MERGED",
+      "title": "feat: atualização da galeria Fecap Cases"
+    },
+    {
+      "createdAt": "2026-09-19T23:08:17Z",
+      "mergedAt": "2026-09-19T23:09:17Z",
+      "number": 2,
+      "state": "MERGED",
+      "title": "feat: painel controla todas as páginas internas do site"
+    },
+    {
+      "createdAt": "2026-09-19T01:31:00Z",
+      "mergedAt": "2026-09-19T18:06:43Z",
+      "number": 1,
+      "state": "MERGED",
+      "title": "chore: migra para Next.js 16.3.5 e React 19.3"
+    }
+  ],
+  "contribuidores_quantidade": 1,
+  "contribuidores_commits": [
+    18
+  ],
+  "commits_main": [
+    {
+      "sha": "078333c",
+      "data": "2026-10-21T17:24:34Z",
+      "mensagem": "Merge pull request #3 from NucleoTechFecap/feat/galeria-drive"
+    },
+    {
+      "sha": "6050a4e",
+      "data": "2026-10-21T17:17:08Z",
+      "mensagem": "feat: atualização da galeria Fecap Cases"
+    },
+    {
+      "sha": "4144b66",
+      "data": "2026-10-06T01:05:56Z",
+      "mensagem": "feat: páginas do site entram sozinhas no menu"
+    },
+    {
+      "sha": "b27d913",
+      "data": "2026-10-06T01:05:34Z",
+      "mensagem": "feat: fonte Syne como principal, sem degradês e sem círculos decorativos"
+    },
+    {
+      "sha": "3df1d98",
+      "data": "2026-09-19T23:09:17Z",
+      "mensagem": "Merge pull request #2 from NucleoTechFecap/feat/painel-paginas-internas"
+    },
+    {
+      "sha": "659283a",
+      "data": "2026-09-19T23:08:29Z",
+      "mensagem": "feat: painel controla todas as páginas internas do site"
+    },
+    {
+      "sha": "1d83ea1",
+      "data": "2026-09-19T18:06:43Z",
+      "mensagem": "Merge pull request #1 from NucleoTechFecap/chore/next-16"
+    },
+    {
+      "sha": "da40fea",
+      "data": "2026-09-19T18:03:38Z",
+      "mensagem": "feat: Vercel Analytics no layout raiz"
+    },
+    {
+      "sha": "f11b0a5",
+      "data": "2026-09-19T18:03:38Z",
+      "mensagem": "feat: página 404 com a identidade do FECAP Cases"
+    },
+    {
+      "sha": "bba3571",
+      "data": "2026-09-19T18:03:38Z",
+      "mensagem": "feat: URLs oficiais de Instagram e TikTok (padrões do site e migration do CMS)"
+    },
+    {
+      "sha": "730778e",
+      "data": "2026-09-19T17:57:34Z",
+      "mensagem": "feat: painel admin com a identidade visual da landing e página Início"
+    },
+    {
+      "sha": "f79bb78",
+      "data": "2026-09-19T17:57:34Z",
+      "mensagem": "fix: og:image e sitemap no domínio oficial; ícone do site e llms.txt"
+    },
+    {
+      "sha": "095bcd4",
+      "data": "2026-09-19T01:44:15Z",
+      "mensagem": "feat: arte oficial completa como imagem de compartilhamento (Open Graph)"
+    },
+    {
+      "sha": "538aa9c",
+      "data": "2026-09-19T01:32:48Z",
+      "mensagem": "chore: adiciona AGENTS.md/CLAUDE.md gerados pelo next dev (Next 16)"
+    },
+    {
+      "sha": "74750e7",
+      "data": "2026-09-19T01:31:07Z",
+      "mensagem": "chore: migra para Next.js 16.3.5 e React 19.3"
+    },
+    {
+      "sha": "2264792",
+      "data": "2026-09-19T01:10:20Z",
+      "mensagem": "fix: atualiza Next.js para 15.5.25 (CVE-2025-66478)"
+    },
+    {
+      "sha": "5832934",
+      "data": "2026-09-19T01:02:25Z",
+      "mensagem": "feat: módulo de Blog, SEO do site e transição de páginas"
+    },
+    {
+      "sha": "cc52fe8",
+      "data": "2026-09-18T21:22:27Z",
+      "mensagem": "feat: primeiro commit da landing page FecapCases"
+    }
+  ],
+  "linguagens": {
+    "TypeScript": 587237,
+    "CSS": 88933,
+    "PLpgSQL": 32483,
+    "JavaScript": 292
+  }
+}

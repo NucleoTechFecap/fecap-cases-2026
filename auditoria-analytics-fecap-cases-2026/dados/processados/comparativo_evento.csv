@@ -1,0 +1,4 @@
+periodo,inicio,fim,dias_no_periodo,dias_com_dados,cobertura_pct,visualizacoes_observadas,media_diaria_visualizacoes,situacao
+Divulgação (antes do evento),2026-09-19,2026-10-18,30,0,0.0,,,Indisponível: números apagados após 31 dias
+Durante o evento,2026-10-19,2026-10-23,5,0,0.0,,,Indisponível: números apagados após 31 dias
+Depois do evento,2026-10-24,2026-12-04,42,30,71.4,304,10.13,Parcialmente disponível

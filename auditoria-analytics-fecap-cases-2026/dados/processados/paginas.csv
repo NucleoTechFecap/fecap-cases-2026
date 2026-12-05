@@ -1,0 +1,11 @@
+rota,pagina,visualizacoes,visitantes_unicos,participacao_pct,media_diaria,primeiro_dia_com_acesso_na_janela,ultimo_dia_com_acesso_na_janela,dia_de_maior_movimento,principais_origens,computador,celular,taxa_rejeicao,tempo_medio_permanencia
+/,Página inicial,127,98,41.8,4.23,2026-11-05,2026-12-04,2026-11-09 (14),(direto) (89); google.com (31); canva.com (2),95,31,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)
+/blog/[slug],Artigos do blog (somados),47,26,15.5,1.57,2026-11-05,2026-12-04,2026-11-09 (16),(direto) (47),18,26,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)
+/blog,Página principal do blog,31,16,10.2,1.03,2026-11-05,2026-12-03,2026-11-09 (11),(direto) (28); google.com (3),23,7,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)
+/sobre,Sobre,28,18,9.2,0.93,2026-11-09,2026-12-04,2026-12-03 (9),(direto) (23); google.com (5),22,5,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)
+/programacao,Programação,21,15,6.9,0.7,2026-11-09,2026-12-04,2026-11-12 (4),(direto) (20); bing.com (1),18,2,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)
+/galeria,Galeria,19,16,6.2,0.63,2026-11-09,2026-12-03,2026-11-13 (6),(direto) (19),14,5,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)
+/patrocinadores,Patrocinadores,15,10,4.9,0.5,2026-11-11,2026-12-03,2026-11-11 (3),(direto) (13); google.com (2),14,1,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)
+/ingressos,Ingressos,12,12,3.9,0.4,2026-11-06,2026-12-04,2026-11-10 (2),(direto) (11); google.com (1),6,5,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)
+/contato,Contato,2,2,0.7,0.07,2026-11-12,2026-11-30,2026-11-12 (1),(direto) (2),2,0,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)
+/duvidas,Dúvidas frequentes,2,2,0.7,0.07,2026-11-12,2026-12-03,2026-11-12 (1),(direto) (2),2,0,Indisponível (não exposta pela API no plano Hobby),Não coletado (Vercel Web Analytics não mede)

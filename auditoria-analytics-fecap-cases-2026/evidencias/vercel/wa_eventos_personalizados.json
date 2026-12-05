@@ -1,0 +1,20 @@
+{
+  "error": {
+    "code": "payment_required",
+    "message": "Accessing Analytics custom events requires an Enterprise or Pro plan.",
+    "hint": "Ask a team owner to confirm the required plan or subscription before changing billing. Retry after access is enabled.",
+    "retryable": false,
+    "userActionRequired": true,
+    "cliVersion": "65.4.0",
+    "invocationId": "5cbaccaf-84e1-4967-82fe-7c064d7fb081"
+  },
+  "_coleta": {
+    "comando": "vercel metrics vercel.analytics.event.count --since 2026-11-05T03:00:00Z --until 2026-12-05T03:00:00Z --granularity 1h --json --non-interactive",
+    "coletado_em": "2026-12-05T20:50:47Z",
+    "granularidade_pedida": {
+      "hours": 1
+    },
+    "granularidade_efetiva": {},
+    "granularidade_respeitada": null
+  }
+}

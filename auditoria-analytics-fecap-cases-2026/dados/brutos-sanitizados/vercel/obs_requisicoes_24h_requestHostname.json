@@ -1,0 +1,281 @@
+{
+  "query": {
+    "metric": "vercel.request.count",
+    "aggregation": "count",
+    "groupBy": [
+      "requestHostname"
+    ],
+    "startTime": "2026-12-04T20:00:00.000Z",
+    "endTime": "2026-12-05T20:00:00.000Z",
+    "granularity": {
+      "hours": 1
+    },
+    "orderBy": "count",
+    "orderDirection": "desc"
+  },
+  "summary": [
+    {
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 305
+    },
+    {
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 60
+    }
+  ],
+  "data": [
+    {
+      "timestamp": "2026-12-04T20:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-04T20:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 1
+    },
+    {
+      "timestamp": "2026-12-04T21:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 41
+    },
+    {
+      "timestamp": "2026-12-04T21:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 0
+    },
+    {
+      "timestamp": "2026-12-04T22:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 13
+    },
+    {
+      "timestamp": "2026-12-04T22:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 0
+    },
+    {
+      "timestamp": "2026-12-04T23:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 4
+    },
+    {
+      "timestamp": "2026-12-04T23:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 0
+    },
+    {
+      "timestamp": "2026-12-05T00:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-05T00:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-05T01:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 3
+    },
+    {
+      "timestamp": "2026-12-05T01:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-05T02:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 8
+    },
+    {
+      "timestamp": "2026-12-05T02:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-05T03:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 7
+    },
+    {
+      "timestamp": "2026-12-05T03:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 5
+    },
+    {
+      "timestamp": "2026-12-05T04:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 40
+    },
+    {
+      "timestamp": "2026-12-05T04:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 1
+    },
+    {
+      "timestamp": "2026-12-05T05:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 6
+    },
+    {
+      "timestamp": "2026-12-05T05:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-05T06:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 15
+    },
+    {
+      "timestamp": "2026-12-05T06:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 29
+    },
+    {
+      "timestamp": "2026-12-05T07:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 4
+    },
+    {
+      "timestamp": "2026-12-05T07:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-05T08:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 3
+    },
+    {
+      "timestamp": "2026-12-05T08:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 1
+    },
+    {
+      "timestamp": "2026-12-05T09:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 9
+    },
+    {
+      "timestamp": "2026-12-05T09:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 1
+    },
+    {
+      "timestamp": "2026-12-05T10:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 52
+    },
+    {
+      "timestamp": "2026-12-05T10:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 1
+    },
+    {
+      "timestamp": "2026-12-05T11:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 15
+    },
+    {
+      "timestamp": "2026-12-05T11:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 4
+    },
+    {
+      "timestamp": "2026-12-05T12:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 7
+    },
+    {
+      "timestamp": "2026-12-05T12:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 0
+    },
+    {
+      "timestamp": "2026-12-05T13:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 3
+    },
+    {
+      "timestamp": "2026-12-05T13:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 1
+    },
+    {
+      "timestamp": "2026-12-05T14:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 3
+    },
+    {
+      "timestamp": "2026-12-05T14:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-05T15:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 6
+    },
+    {
+      "timestamp": "2026-12-05T15:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 1
+    },
+    {
+      "timestamp": "2026-12-05T16:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 0
+    },
+    {
+      "timestamp": "2026-12-05T16:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 0
+    },
+    {
+      "timestamp": "2026-12-05T17:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 7
+    },
+    {
+      "timestamp": "2026-12-05T17:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 1
+    },
+    {
+      "timestamp": "2026-12-05T18:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-05T18:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 2
+    },
+    {
+      "timestamp": "2026-12-05T19:00:00.000Z",
+      "requestHostname": "www.fecapcases.com.br",
+      "vercel_request_count_count": 53
+    },
+    {
+      "timestamp": "2026-12-05T19:00:00.000Z",
+      "requestHostname": "fecapcases.com.br",
+      "vercel_request_count_count": 0
+    }
+  ],
+  "orderBy": "count",
+  "orderDirection": "desc",
+  "_coleta": {
+    "comando": "vercel metrics vercel.request.count --since 2026-12-04T20:00:00Z --until 2026-12-05T20:00:00Z --granularity 1h --json --non-interactive --group-by requestHostname --limit 200",
+    "coletado_em": "2026-12-05T20:51:05Z",
+    "granularidade_pedida": {
+      "hours": 1
+    },
+    "granularidade_efetiva": {
+      "hours": 1
+    },
+    "granularidade_respeitada": true
+  }
+}

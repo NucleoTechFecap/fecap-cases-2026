@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visitas ao site — FECAP Cases 2026 · NúcleoTech FECAP</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topo">
+  <div class="shell topo-inner">
+    <div>
+      <p class="kicker">NúcleoTech FECAP · Resultados do site</p>
+      <h1>FECAP Cases 2026 <span>— Direções</span></h1>
+      <p class="sub" id="sub-periodo"></p>
+    </div>
+    <img src="assets/fecap-cases-logo.png" alt="FECAP Cases" class="logo">
+  </div>
+</header>
+
+<main class="shell">
+  <section class="aviso" role="note">
+    <strong>Leia antes:</strong> <span id="aviso-texto"></span>
+  </section>
+
+  <section class="filtros" aria-label="Filtros">
+    <label>De <input type="date" id="f-ini"></label>
+    <label>Até <input type="date" id="f-fim"></label>
+    <label>Página <select id="f-pagina"><option value="">Todas</option></select></label>
+    <label>Origem <select id="f-canal"><option value="">Todas</option></select></label>
+    <label>Aparelho <select id="f-disp"><option value="">Todos</option></select></label>
+    <button id="f-limpar" type="button">Limpar</button>
+    <p class="filtro-nota" id="filtro-nota"></p>
+  </section>
+
+  <section class="cards" id="cards" aria-label="Indicadores"></section>
+
+  <section class="painel">
+    <div class="painel-cab"><h2 id="t-diario">Páginas visualizadas por dia</h2><p>Passe o mouse sobre as barras. Horário de Brasília.</p></div>
+    <div class="grafico" id="g-diario"></div>
+  </section>
+
+  <section class="painel">
+    <div class="painel-cab"><h2>Visitantes por dia</h2><p>Pessoas diferentes em cada dia. Não some os dias: a mesma pessoa pode ter voltado.</p></div>
+    <div class="grafico" id="g-visitantes"></div>
+  </section>
+
+  <div class="duas">
+    <section class="painel">
+      <div class="painel-cab"><h2>Semana a semana</h2><p>Semanas de segunda a domingo; * = semana incompleta.</p></div>
+      <div id="t-semanal"></div>
+    </section>
+    <section class="painel">
+      <div class="painel-cab"><h2>Quando o site é acessado</h2><p>Quanto mais escuro, mais visitas naquele dia da semana e horário. Mostra sempre o período inteiro.</p></div>
+      <div class="grafico" id="g-calor"></div>
+    </section>
+  </div>
+
+  <div class="duas">
+    <section class="painel">
+      <div class="painel-cab"><h2>Páginas mais visitadas</h2><p id="p-paginas-nota">Período escolhido. Clique numa página para filtrar.</p></div>
+      <div class="grafico" id="g-paginas"></div>
+    </section>
+    <section class="painel">
+      <div class="painel-cab"><h2>De onde vieram os visitantes</h2><p>Período escolhido. “Sem origem identificada” inclui links abertos no WhatsApp e no Instagram, QR Codes e e-mails.</p></div>
+      <div class="grafico" id="g-canais"></div>
+    </section>
+  </div>
+
+  <div class="duas">
+    <section class="painel">
+      <div class="painel-cab"><h2>Aparelhos</h2><p>Período escolhido.</p></div>
+      <div class="grafico" id="g-disp"></div>
+    </section>
+    <section class="painel">
+      <div class="painel-cab"><h2>Países</h2><p>Período inteiro. Países com menos de 3 visitantes foram agrupados para proteger a privacidade.</p></div>
+      <div class="grafico" id="g-paises"></div>
+    </section>
+  </div>
+
+  <div class="duas">
+    <section class="painel">
+      <div class="painel-cab"><h2>Navegadores de internet</h2><p>Período inteiro. “Instagram App” e “Facebook” são links abertos dentro desses aplicativos.</p></div>
+      <div class="grafico" id="g-nav"></div>
+    </section>
+    <section class="painel">
+      <div class="painel-cab"><h2>Sistema do aparelho</h2><p>Período inteiro (Windows, iPhone/iOS, Android etc.).</p></div>
+      <div class="grafico" id="g-so"></div>
+    </section>
+  </div>
+
+  <section class="painel">
+    <div class="painel-cab"><h2>Artigos do blog</h2><p id="p-blog"></p></div>
+    <div id="t-artigos" class="tabela-wrap"></div>
+  </section>
+
+  <section class="painel">
+    <div class="painel-cab"><h2>Sites de onde vieram os visitantes</h2><p>Período inteiro.</p></div>
+    <div id="t-refs" class="tabela-wrap"></div>
+  </section>
+
+  <section class="painel">
+    <div class="painel-cab"><h2>O que pode ser comprovado em cada fase do evento</h2><p id="p-evento"></p></div>
+    <div id="t-evento" class="tabela-wrap"></div>
+  </section>
+
+  <section class="painel">
+    <div class="painel-cab"><h2>De onde vieram os dados</h2><p>Nenhum número foi estimado ou inventado. Os números foram conferidos entre si antes da publicação.</p></div>
+    <div id="t-fontes" class="tabela-wrap"></div>
+  </section>
+
+  <section class="painel">
+    <div class="painel-cab"><h2>Como ler os números</h2></div>
+    <dl id="glossario" class="glossario"></dl>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="shell" id="rodape"></div>
+</footer>
+
+<div id="tooltip" role="tooltip" hidden></div>
+<script src="data.js"></script>
+<script src="textos.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

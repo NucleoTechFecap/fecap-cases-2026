@@ -1,0 +1,17 @@
+{
+  "error": {
+    "code": "bad_request",
+    "message": "The hobby plan grants access to the latest 31 days of Web Analytics data.",
+    "cliVersion": "65.4.0",
+    "invocationId": "c596e4af-943c-4f83-b902-cf29e6b3806d"
+  },
+  "_coleta": {
+    "comando": "vercel metrics vercel.analytics.page_view.count --since 2026-09-19T23:00:00Z --until 2026-12-05T03:00:00Z --granularity 1d --json --non-interactive",
+    "coletado_em": "2026-12-05T20:50:51Z",
+    "granularidade_pedida": {
+      "days": 1
+    },
+    "granularidade_efetiva": {},
+    "granularidade_respeitada": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "coletado_em": "2026-12-05T20:39:02Z",
+  "projeto": {
+    "nome": "fecap-cases-2026",
+    "project_id": "prj_380bX4SyBAxi4PrvelCVAVzllGP5",
+    "team_id": "team_CStnGSWcyPOH5k7H1K43x9MA"
+  },
+  "deployments": [
+    {
+      "id": "dpl_4RpRDqCddPHLqakNXRhm5toor7kS",
+      "alvo": "production",
+      "estado": "READY",
+      "criado_em_ms": 1792603477891,
+      "url": "fecap-cases-2026-imwfqae2y-nucleo-techs-projects.vercel.app",
+      "commit": "078333c",
+      "branch": "main"
+    },
+    {
+      "id": "dpl_BYQF18NHKp9CuPFr8M15i2XeBfo3",
+      "alvo": "preview",
+      "estado": "READY",
+      "criado_em_ms": 1792603009689,
+      "url": "fecap-cases-2026-cw5u9mv1e-nucleo-techs-projects.vercel.app",
+      "commit": "6050a4e",
+      "branch": "feat/galeria-drive"
+    },
+    {
+      "id": "dpl_EWjULSjCFrWxaqcCxDV3cYdFgLGJ",
+      "alvo": "production",
+      "estado": "READY",
+      "criado_em_ms": 1791248739250,
+      "url": "fecap-cases-2026-31llmvu99-nucleo-techs-projects.vercel.app",
+      "commit": "4144b66",
+      "branch": "main"
+    },
+    {
+      "id": "dpl_HMzS5DTje57QPutU9cHRYjLSHuxn",
+      "alvo": "production",
+      "estado": "READY",
+      "criado_em_ms": 1789859360043,
+      "url": "fecap-cases-2026-873jdtss1-nucleo-techs-projects.vercel.app",
+      "commit": "3df1d98",
+      "branch": "main"
+    }
+  ],
+  "project_inspect": [],
+  "dominio_inspect": [
+    "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />",
+    "> Domain fecapcases.com.br found under nucleo-techs-projects [2s]",
+    "General",
+    "Name\t\t\tfecapcases.com.br",
+    "Registrar\t\t\tThird Party",
+    "Expiration Date\t\t-",
+    "Creator\t\t\tnucleotechfecap",
+    "Created At\t\t\t18 September 2026 18:26:21 [78d ago]",
+    "Edge Network\t\tyes",
+    "Renewal Price\t\t-",
+    "Nameservers",
+    "Intended Nameservers    Current Nameservers",
+    "ns1.vercel-dns.com      ns1.vercel-dns.com     ✔",
+    "ns2.vercel-dns.com      ns2.vercel-dns.com     ✔",
+    "Projects",
+    "Project             Domains",
+    "fecap-cases-2026    fecapcases.com.br, www.fecapcases.com.br"
+  ]
+}
