@@ -1,0 +1,7 @@
+{
+  "descricao": "Cópias das respostas originais (sanitizadas) que comprovam os achados: limites de plano, retenção, RLS, integrações e histórico.",
+  "vercel/wa_historico_completo_teste.json": "Prova da retenção de 31 dias (consulta desde 19/09/2026 recusada).",
+  "vercel/obs_requisicoes_30d_teste.json": "Prova de que o histórico de requisições exige Observability Plus.",
+  "supabase/supabase_publico.json": "tabelas_restritas = HTTP 401 para acesso anônimo (RLS/GRANT ativos).",
+  "outras-fontes/repositorio-codigo-e-historico.json": "Ocorrências de analytics no código e commits."
+}

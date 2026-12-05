@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="302.4pt" viewBox="0 0 792 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-05T18:18:49.643389</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7+dfsg1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4 
+L 792 302.4 
+L 792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 158.4 250.992 
+L 768.24 250.992 
+L 768.24 60.48 
+L 158.4 60.48 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 158.4 250.992 
+L 158.4 60.48 
+" clip-path="url(#p273626f6b2)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m1a9cde4fcb" d="M 0 0 
+L 0 3.5 
+" style="stroke: #5b6477; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m1a9cde4fcb" x="158.4" y="250.992" style="fill: #5b6477; stroke: #5b6477; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5b6477" x="158.4" y="265.590438" transform="rotate(-0 158.4 265.590438)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 245.52 250.992 
+L 245.52 60.48 
+" clip-path="url(#p273626f6b2)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m1a9cde4fcb" x="245.52" y="250.992" style="fill: #5b6477; stroke: #5b6477; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5b6477" x="245.52" y="265.590438" transform="rotate(-0 245.52 265.590438)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 332.64 250.992 
+L 332.64 60.48 
+" clip-path="url(#p273626f6b2)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m1a9cde4fcb" x="332.64" y="250.992" style="fill: #5b6477; stroke: #5b6477; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5b6477" x="332.64" y="265.590438" transform="rotate(-0 332.64 265.590438)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 419.76 250.992 
+L 419.76 60.48 
+" clip-path="url(#p273626f6b2)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m1a9cde4fcb" x="419.76" y="250.992" style="fill: #5b6477; stroke: #5b6477; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5b6477" x="419.76" y="265.590438" transform="rotate(-0 419.76 265.590438)">75%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 506.88 250.992 
+L 506.88 60.48 
+" clip-path="url(#p273626f6b2)" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m1a9cde4fcb" x="506.88" y="250.992" style="fill: #5b6477; stroke: #5b6477; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5b6477" x="506.88" y="265.590438" transform="rotate(-0 506.88 265.590438)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <defs>
+       <path id="m37928dfdab" d="M 0 0 
+L -3.5 0 
+" style="stroke: #5b6477; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m37928dfdab" x="158.4" y="87.817283" style="fill: #5b6477; stroke: #5b6477; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #5b6477" transform="translate(18.299844 86.958065)">Divulgação (antes do evento)</text>
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #5b6477" transform="translate(43.1525 97.036096)">19/09/2026–18/10/2026</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m37928dfdab" x="158.4" y="155.736" style="fill: #5b6477; stroke: #5b6477; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #5b6477" transform="translate(72.412344 154.800141)">Durante o evento</text>
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #5b6477" transform="translate(43.1525 164.878172)">19/10/2026–23/10/2026</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m37928dfdab" x="158.4" y="223.654717" style="fill: #5b6477; stroke: #5b6477; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #5b6477" transform="translate(72.440469 222.718857)">Depois do evento</text>
+      <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #5b6477" transform="translate(43.1525 232.796888)">24/10/2026–04/12/2026</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 158.4 106.49493 
+L 506.88 106.49493 
+L 506.88 69.139636 
+L 158.4 69.139636 
+z
+" clip-path="url(#p273626f6b2)" style="fill: #e6e8ee"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 158.4 174.413647 
+L 506.88 174.413647 
+L 506.88 137.058353 
+L 158.4 137.058353 
+z
+" clip-path="url(#p273626f6b2)" style="fill: #e6e8ee"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 158.4 242.332364 
+L 506.88 242.332364 
+L 506.88 204.97707 
+L 158.4 204.97707 
+z
+" clip-path="url(#p273626f6b2)" style="fill: #e6e8ee"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 158.4 106.49493 
+L 158.4 106.49493 
+L 158.4 69.139636 
+L 158.4 69.139636 
+z
+" clip-path="url(#p273626f6b2)" style="fill: #392bfa"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 158.4 174.413647 
+L 158.4 174.413647 
+L 158.4 137.058353 
+L 158.4 137.058353 
+z
+" clip-path="url(#p273626f6b2)" style="fill: #392bfa"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 158.4 242.332364 
+L 407.21472 242.332364 
+L 407.21472 204.97707 
+L 158.4 204.97707 
+z
+" clip-path="url(#p273626f6b2)" style="fill: #392bfa"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 158.4 250.992 
+L 158.4 60.48 
+" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 158.4 250.992 
+L 768.24 250.992 
+" style="fill: none; stroke: #e6e8ee; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #062f68" x="510.3648" y="90.480721" transform="rotate(-0 510.3648 90.480721)">0 de 30 dias · números já apagados</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #062f68" x="510.3648" y="158.399437" transform="rotate(-0 510.3648 158.399437)">0 de 5 dias · números já apagados</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #062f68" x="510.3648" y="226.146592" transform="rotate(-0 510.3648 226.146592)">30 de 42 dias · 304 visualizações</text>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #062f68" x="63.36" y="26.517656" transform="rotate(-0 63.36 26.517656)">Quanto de cada fase do evento pode ser comprovado</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5b6477" x="63.36" y="42.774438" transform="rotate(-0 63.36 42.774438)">Dias de cada fase com números de visitas disponíveis (barra cheia = fase inteira comprovada)</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; fill: #5b6477" transform="translate(63.36 287.545875)">Fonte: medição de audiência do site · 19/09/2026 a 04/12/2026 · coletado em 05/12/2026</text>
+   <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; fill: #5b6477" transform="translate(63.36 296.304234)">Nota: Evento: 19/10/2026 a 23/10/2026. A divulgação e o evento não podem ser comparados: a ferramenta apaga os números após 31 dias.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p273626f6b2">
+   <rect x="158.4" y="60.48" width="609.84" height="190.512"/>
+  </clipPath>
+ </defs>
+</svg>

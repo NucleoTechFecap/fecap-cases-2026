@@ -1,0 +1,14 @@
+verificacao,esperado,obtido,ok,nota
+Soma da série horária (consultas diárias) = total do período (views públicas),304,304,True,
+Granularidade horária efetivamente respeitada pela API em todos os dias,True,True,True,
+Soma diária por rota = série diária,304,304,True,
+Views públicas + admin = views de todas as rotas,347,347,True,
+Soma das rotas = total de todas as rotas,347,347,True,
+Soma por dispositivo = total público,304,304,True,
+Soma por origem = total público,304,304,True,
+Soma por país = total público,304,304,True,
+Consultas agregadas por semana somadas = total público (tolerância 1%),304,306,True,Divergência pequena entre consultas distintas da API; relatórios usam a série horária
+Consultas agregadas por mês somadas = total público (tolerância 1%),304,307,True,Divergência pequena entre consultas distintas da API; relatórios usam a série horária
+Visitantes do período <= soma dos visitantes diários,<= 129,127,True,
+Visitantes de cada semana <= visitantes do período,<= 127,49,True,
+Ambiente: 100% produção (páginas públicas),304,304,True,

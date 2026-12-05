@@ -1,0 +1,177 @@
+{
+  "coletado_em": "2026-12-05T20:38:59Z",
+  "projeto_ref": "vphuduiodyeyhgolwcab",
+  "metodo": "PostgREST público com chave anon (somente o que o RLS libera a visitantes)",
+  "blog_posts_publicos": {
+    "http": 200,
+    "content_range": "0-14/15",
+    "itens": [
+      {
+        "slug": "fecap-cases-chega-a-15-edicao-com-o-tema-direcoes-e-discute-os-caminhos-que-a-comunicacao-esta-toman",
+        "title": "FECAP Cases chega à 15ª edição com o tema \"Direções\" e discute os caminhos que a comunicação está tomando",
+        "status": "published",
+        "published_at": "2026-10-08T13:59:16.517+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "fecap-cases-2026-direcoes-chega-com-nova-plataforma-de-ingressos",
+        "title": "FECAP Cases - Direções chega com nova plataforma de ingressos",
+        "status": "published",
+        "published_at": "2026-10-14T15:43:44.535+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "como-o-movimento-cuida-da-mente-fecap-cases-e-asics-levam-intervencao-visual-ao-campus-nesta-sexta",
+        "title": "Como o movimento cuida da mente? FECAP Cases e ASICS levam intervenção visual ao campus nesta sexta",
+        "status": "published",
+        "published_at": "2026-10-16T00:32:54.018+00:00",
+        "reading_minutes": 2,
+        "is_featured": true,
+        "category_id": null
+      },
+      {
+        "slug": "o-fecap-cases-direcoes-esta-mais-perto-do-que-nunca-ja-consegue-sentir-a-expectativa-no-ar",
+        "title": "O Fecap Cases Direções está mais perto do que nunca! Já consegue sentir a expectativa no ar?",
+        "status": "published",
+        "published_at": "2026-10-16T20:01:20.732+00:00",
+        "reading_minutes": 2,
+        "is_featured": true,
+        "category_id": null
+      },
+      {
+        "slug": "ex-alvarista-abre-programacao-de-workshops-do-fecap-cases-com-foco-nas-estrategias-de-relacoes-publi",
+        "title": "Ex-alvarista abre programação de workshops do FECAP Cases com foco nas estratégias de Relações Públicas no mercado de moda",
+        "status": "published",
+        "published_at": "2026-10-20T13:04:27.724+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "asics-destaca-a-relacao-entre-movimento-e-saude-mental-em-palestra-no-fecap-cases",
+        "title": "ASICS destaca a relação entre movimento e saúde mental em palestra no FECAP Cases",
+        "status": "published",
+        "published_at": "2026-10-21T22:54:17.801+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "memoria-afetiva-e-novas-linguagens-sao-tema-de-palestra-sobre-geracoes-no-fecap-cases",
+        "title": "Memória afetiva e novas linguagens são tema de palestra sobre gerações no FECAP Cases",
+        "status": "published",
+        "published_at": "2026-10-23T01:03:11.256+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "a-atencao-muda-de-lugar-painel-com-melissa-nkechi-supervisora-de-midia-na-wpp-discute-como-capturar",
+        "title": "\"A atenção muda de lugar\": painel com Melissa Nkechi, supervisora de mídia na WPP, discute como capturar atenção em um ecossistema fragmentado.",
+        "status": "published",
+        "published_at": "2026-10-27T18:19:29.352+00:00",
+        "reading_minutes": 3,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "fecap-cases-debate-novos-caminhos-para-a-influencia-digital",
+        "title": "FECAP CASES debate novos caminhos para a influência digital",
+        "status": "published",
+        "published_at": "2026-10-27T18:20:13.594+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "alem-do-jogo-o-que-faz-uma-pessoa-acompanhar-um-time-vibrar-por-uma-vitoria-e-se-sentir-parte-de-uma",
+        "title": "Além do jogo: o que faz uma pessoa acompanhar um time, vibrar por uma vitória e se sentir parte de uma comunidade?",
+        "status": "published",
+        "published_at": "2026-10-27T18:30:59.482+00:00",
+        "reading_minutes": 1,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "criando-auras-com-salada-mistica-como-o-audiovisual-os-cacarecos-a-comunicacao-e-a-criatividade-trab",
+        "title": "“Criando auras com Salada Mística”: como o audiovisual, os “cacarecos”, a comunicação e a criatividade trabalham juntos",
+        "status": "published",
+        "published_at": "2026-11-04T23:24:00.229+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "a-experiencia-e-o-destino-mas-a-relacao-e-o-caminho-fecap-cases-une-luxo-dermocosmetica-e-estrategia",
+        "title": "\"A experiência é o destino, mas a relação é o caminho\": FECAP Cases une luxo, dermocosmética e estratégia de influência com especialista da Isdin",
+        "status": "published",
+        "published_at": "2026-11-04T23:29:05.751+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "workshop-do-fecap-cases-2026-mostra-a-estudantes-como-construir-uma-marca-pessoal-a-partir-da-propri",
+        "title": "Workshop do FECAP Cases 2026 mostra a estudantes como construir uma marca pessoal a partir da própria história",
+        "status": "published",
+        "published_at": "2026-11-04T23:33:44.049+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "levi-s-apresenta-sua-historia-e-os-caminhos-para-o-futuro-no-fecap-cases",
+        "title": "Levi’s apresenta sua história e os caminhos para o futuro no FECAP Cases",
+        "status": "published",
+        "published_at": "2026-11-04T23:36:57.293+00:00",
+        "reading_minutes": 1,
+        "is_featured": false,
+        "category_id": null
+      },
+      {
+        "slug": "para-onde-apontam-as-tendencias-oakley-destaca-autenticidade-e-confianca-como-pilares-do-marketing-d",
+        "title": "Para onde apontam as tendências? Oakley destaca autenticidade e confiança como pilares do marketing de influência no FECAP Cases",
+        "status": "published",
+        "published_at": "2026-11-04T23:42:55.341+00:00",
+        "reading_minutes": 2,
+        "is_featured": false,
+        "category_id": null
+      }
+    ]
+  },
+  "blog_categorias_publicas": {
+    "http": 200,
+    "content_range": "*/0",
+    "quantidade": 0
+  },
+  "blog_tags_publicas": {
+    "http": 200,
+    "content_range": "0-0/1",
+    "quantidade": 1
+  },
+  "blog_post_tags_publicas": {
+    "http": 200,
+    "quantidade": 1
+  },
+  "tabelas_restritas": {
+    "contact_submissions": 401,
+    "profiles": 401,
+    "landing_audit_logs": 401,
+    "landing_versions": 401,
+    "landing_pages": 401,
+    "landing_assets": 401
+  },
+  "evento_conteudo_publicado": {
+    "http": 200,
+    "startDate": "2026-10-19",
+    "endDate": "2026-10-23",
+    "timezone": "America/Sao_Paulo",
+    "location": "FECAP · SÃO PAULO",
+    "targetDate": "2026-10-19",
+    "targetTime": "08:00"
+  }
+}

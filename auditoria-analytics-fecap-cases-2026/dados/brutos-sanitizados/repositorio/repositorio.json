@@ -1,0 +1,220 @@
+{
+  "coletado_em": "2026-12-05T20:39:02Z",
+  "commit_head": "6050a4e0549bd8bbf7bcfb45ae9a07db77b3ce13",
+  "branch": "feat/galeria-drive",
+  "alteracoes_locais": [],
+  "commits": [
+    {
+      "sha": "078333c",
+      "data": "2026-10-21T14:24:34-03:00",
+      "mensagem": "Merge pull request #3 from NucleoTechFecap/feat/galeria-drive"
+    },
+    {
+      "sha": "6050a4e",
+      "data": "2026-10-21T14:17:08-03:00",
+      "mensagem": "feat: atualização da galeria Fecap Cases"
+    },
+    {
+      "sha": "4144b66",
+      "data": "2026-10-05T22:05:56-03:00",
+      "mensagem": "feat: páginas do site entram sozinhas no menu"
+    },
+    {
+      "sha": "b27d913",
+      "data": "2026-10-05T22:05:34-03:00",
+      "mensagem": "feat: fonte Syne como principal, sem degradês e sem círculos decorativos"
+    },
+    {
+      "sha": "3df1d98",
+      "data": "2026-09-19T20:09:17-03:00",
+      "mensagem": "Merge pull request #2 from NucleoTechFecap/feat/painel-paginas-internas"
+    },
+    {
+      "sha": "659283a",
+      "data": "2026-09-19T20:08:29-03:00",
+      "mensagem": "feat: painel controla todas as páginas internas do site"
+    },
+    {
+      "sha": "1d83ea1",
+      "data": "2026-09-19T15:06:43-03:00",
+      "mensagem": "Merge pull request #1 from NucleoTechFecap/chore/next-16"
+    },
+    {
+      "sha": "a5fe8dd",
+      "data": "2026-09-19T15:03:38-03:00",
+      "mensagem": "feat: Vercel Analytics no layout raiz"
+    },
+    {
+      "sha": "da40fea",
+      "data": "2026-09-19T15:03:38-03:00",
+      "mensagem": "feat: Vercel Analytics no layout raiz"
+    },
+    {
+      "sha": "48b0ae2",
+      "data": "2026-09-19T15:03:38-03:00",
+      "mensagem": "feat: página 404 com a identidade do FECAP Cases"
+    },
+    {
+      "sha": "f11b0a5",
+      "data": "2026-09-19T15:03:38-03:00",
+      "mensagem": "feat: página 404 com a identidade do FECAP Cases"
+    },
+    {
+      "sha": "5f4aa41",
+      "data": "2026-09-19T15:03:38-03:00",
+      "mensagem": "feat: URLs oficiais de Instagram e TikTok (padrões do site e migration do CMS)"
+    },
+    {
+      "sha": "bba3571",
+      "data": "2026-09-19T15:03:38-03:00",
+      "mensagem": "feat: URLs oficiais de Instagram e TikTok (padrões do site e migration do CMS)"
+    },
+    {
+      "sha": "4a6ead7",
+      "data": "2026-09-19T14:57:34-03:00",
+      "mensagem": "feat: painel admin com a identidade visual da landing e página Início"
+    },
+    {
+      "sha": "730778e",
+      "data": "2026-09-19T14:57:34-03:00",
+      "mensagem": "feat: painel admin com a identidade visual da landing e página Início"
+    },
+    {
+      "sha": "00bfc4a",
+      "data": "2026-09-19T14:57:34-03:00",
+      "mensagem": "fix: og:image e sitemap no domínio oficial; ícone do site e llms.txt"
+    },
+    {
+      "sha": "f79bb78",
+      "data": "2026-09-19T14:57:34-03:00",
+      "mensagem": "fix: og:image e sitemap no domínio oficial; ícone do site e llms.txt"
+    },
+    {
+      "sha": "67fe0ce",
+      "data": "2026-09-18T22:44:15-03:00",
+      "mensagem": "feat: arte oficial completa como imagem de compartilhamento (Open Graph)"
+    },
+    {
+      "sha": "095bcd4",
+      "data": "2026-09-18T22:44:15-03:00",
+      "mensagem": "feat: arte oficial completa como imagem de compartilhamento (Open Graph)"
+    },
+    {
+      "sha": "565bbdf",
+      "data": "2026-09-18T22:32:48-03:00",
+      "mensagem": "chore: adiciona AGENTS.md/CLAUDE.md gerados pelo next dev (Next 16)"
+    },
+    {
+      "sha": "538aa9c",
+      "data": "2026-09-18T22:32:48-03:00",
+      "mensagem": "chore: adiciona AGENTS.md/CLAUDE.md gerados pelo next dev (Next 16)"
+    },
+    {
+      "sha": "14cf93d",
+      "data": "2026-09-18T22:31:07-03:00",
+      "mensagem": "chore: migra para Next.js 16.3.5 e React 19.3"
+    },
+    {
+      "sha": "74750e7",
+      "data": "2026-09-18T22:31:07-03:00",
+      "mensagem": "chore: migra para Next.js 16.3.5 e React 19.3"
+    },
+    {
+      "sha": "2264792",
+      "data": "2026-09-18T22:10:20-03:00",
+      "mensagem": "fix: atualiza Next.js para 15.5.25 (CVE-2025-66478)"
+    },
+    {
+      "sha": "5832934",
+      "data": "2026-09-18T22:02:25-03:00",
+      "mensagem": "feat: módulo de Blog, SEO do site e transição de páginas"
+    },
+    {
+      "sha": "cc52fe8",
+      "data": "2026-09-18T18:22:27-03:00",
+      "mensagem": "feat: primeiro commit da landing page FecapCases"
+    }
+  ],
+  "commits_que_tocam_vercel_analytics": [
+    {
+      "sha": "a5fe8dd",
+      "data": "2026-09-19T15:03:38-03:00",
+      "mensagem": "feat: Vercel Analytics no layout raiz"
+    },
+    {
+      "sha": "da40fea",
+      "data": "2026-09-19T15:03:38-03:00",
+      "mensagem": "feat: Vercel Analytics no layout raiz"
+    }
+  ],
+  "ocorrencias_analytics": [
+    "app/layout.tsx:3:import { Analytics } from \"@vercel/analytics/next\";",
+    "package.json:22:    \"@vercel/analytics\": \"^2.0.1\","
+  ],
+  "arquivos_de_rota": [
+    "app/admin/(bare)/blog/[id]/preview/page.tsx",
+    "app/admin/(bare)/landing-page/preview/page.tsx",
+    "app/admin/(panel)/blog/[id]/edit/page.tsx",
+    "app/admin/(panel)/blog/categories/page.tsx",
+    "app/admin/(panel)/blog/media/page.tsx",
+    "app/admin/(panel)/blog/new/page.tsx",
+    "app/admin/(panel)/blog/page.tsx",
+    "app/admin/(panel)/blog/tags/page.tsx",
+    "app/admin/(panel)/landing-page/page.tsx",
+    "app/admin/(panel)/page.tsx",
+    "app/admin/login/page.tsx",
+    "app/blog/[slug]/page.tsx",
+    "app/blog/page.tsx",
+    "app/contato/page.tsx",
+    "app/duvidas/page.tsx",
+    "app/galeria/page.tsx",
+    "app/ingressos/page.tsx",
+    "app/llms.txt/route.ts",
+    "app/not-found.tsx",
+    "app/page.tsx",
+    "app/patrocinadores/page.tsx",
+    "app/programacao/page.tsx",
+    "app/robots.ts",
+    "app/sitemap.ts",
+    "app/sobre/page.tsx"
+  ],
+  "dependencias": {
+    "@animateicons/react": "^0.5.0",
+    "@gsap/react": "^2.1.2",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.109.0",
+    "@tiptap/extension-highlight": "^3.31.3",
+    "@tiptap/extension-image": "^3.31.3",
+    "@tiptap/extension-text-align": "^3.31.3",
+    "@tiptap/pm": "^3.31.3",
+    "@tiptap/react": "^3.31.3",
+    "@tiptap/starter-kit": "^3.31.3",
+    "@vercel/analytics": "^2.0.1",
+    "gsap": "^3.15.0",
+    "next": "16.3.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "^4.6.5"
+  },
+  "arquivos_env_versionados": [
+    ".env.example"
+  ],
+  "migrations": [
+    "20260918000000_landing_cms.sql",
+    "20260918000100_landing_cms_grants.sql",
+    "20260918000200_blog.sql",
+    "20260919000000_social_urls.sql"
+  ],
+  "tabelas_public": [
+    "blog_categories",
+    "blog_post_tags",
+    "blog_posts",
+    "blog_tags",
+    "contact_submissions",
+    "landing_assets",
+    "landing_audit_logs",
+    "landing_pages",
+    "landing_versions",
+    "profiles"
+  ]
+}

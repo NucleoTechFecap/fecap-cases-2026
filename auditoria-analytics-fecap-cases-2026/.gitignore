@@ -1,0 +1,8 @@
+# Ambiente e caches locais
+.venv/
+__pycache__/
+*.pyc
+# Exportações manuais podem conter dados não revisados: só o LEIA-ME é versionado
+importacoes/**
+!importacoes/
+!importacoes/LEIA-ME.md

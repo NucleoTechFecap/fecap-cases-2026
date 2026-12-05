@@ -1,0 +1,302 @@
+2026-12-05 17:30:34,013 INFO [coleta.vercel] Vercel Web Analytics: janela 2026-11-05T03:00:00Z -> 2026-12-05T03:00:00Z 
+2026-12-05 17:30:35,494 INFO [coleta.vercel]   wa_pageviews_horario: ok
+2026-12-05 17:30:37,682 INFO [coleta.vercel]   wa_visitantes_periodo: ok
+2026-12-05 17:30:39,633 INFO [coleta.vercel]   wa_visitantes_horario: ok
+2026-12-05 17:32:04,008 INFO [coleta.vercel]   wa_dim_route_views: ok
+2026-12-05 17:32:06,139 INFO [coleta.vercel]   wa_dim_route_visitantes: ok
+2026-12-05 17:32:08,120 INFO [coleta.vercel]   wa_dim_requestPath_views: ok
+2026-12-05 17:32:10,280 INFO [coleta.vercel]   wa_dim_requestPath_visitantes: ok
+2026-12-05 17:32:12,657 INFO [coleta.vercel]   wa_dim_requestHostname_views: ok
+2026-12-05 17:32:14,912 INFO [coleta.vercel]   wa_dim_requestHostname_visitantes: ok
+2026-12-05 17:32:17,251 INFO [coleta.vercel]   wa_dim_referrerHostname_views: ok
+2026-12-05 17:32:19,159 INFO [coleta.vercel]   wa_dim_referrerHostname_visitantes: ok
+2026-12-05 17:32:21,435 INFO [coleta.vercel]   wa_dim_country_views: ok
+2026-12-05 17:32:24,823 INFO [coleta.vercel]   wa_dim_country_visitantes: ok
+2026-12-05 17:32:26,764 INFO [coleta.vercel]   wa_dim_deviceType_views: ok
+2026-12-05 17:32:28,597 INFO [coleta.vercel]   wa_dim_deviceType_visitantes: ok
+2026-12-05 17:32:30,675 INFO [coleta.vercel]   wa_dim_osName_views: ok
+2026-12-05 17:32:32,380 INFO [coleta.vercel]   wa_dim_osName_visitantes: ok
+2026-12-05 17:32:34,337 INFO [coleta.vercel]   wa_dim_browserName_views: ok
+2026-12-05 17:32:36,304 INFO [coleta.vercel]   wa_dim_browserName_visitantes: ok
+2026-12-05 17:32:38,881 INFO [coleta.vercel]   wa_dim_utmSource_views: ok
+2026-12-05 17:32:41,380 INFO [coleta.vercel]   wa_dim_utmSource_visitantes: ok
+2026-12-05 17:32:43,110 INFO [coleta.vercel]   wa_dim_utmMedium_views: ok
+2026-12-05 17:32:46,163 INFO [coleta.vercel]   wa_dim_utmMedium_visitantes: ok
+2026-12-05 17:32:48,132 INFO [coleta.vercel]   wa_dim_utmCampaign_views: ok
+2026-12-05 17:32:50,462 INFO [coleta.vercel]   wa_dim_utmCampaign_visitantes: ok
+2026-12-05 17:32:53,394 INFO [coleta.vercel]   wa_dim_utmContent_views: ok
+2026-12-05 17:32:55,398 INFO [coleta.vercel]   wa_dim_utmContent_visitantes: ok
+2026-12-05 17:32:57,281 INFO [coleta.vercel]   wa_dim_utmTerm_views: ok
+2026-12-05 17:32:59,138 INFO [coleta.vercel]   wa_dim_utmTerm_visitantes: ok
+2026-12-05 17:33:01,172 INFO [coleta.vercel]   wa_dim_environment_views: ok
+2026-12-05 17:33:02,950 INFO [coleta.vercel]   wa_dim_environment_visitantes: ok
+2026-12-05 17:33:06,079 INFO [coleta.vercel]   wa_dim_botStatus_views: ok
+2026-12-05 17:33:08,131 INFO [coleta.vercel]   wa_dim_botStatus_visitantes: ok
+2026-12-05 17:33:10,237 INFO [coleta.vercel]   wa_dim_route_x_referrer_views: ok
+2026-12-05 17:33:12,133 INFO [coleta.vercel]   wa_dim_route_x_device_views: ok
+2026-12-05 17:33:13,692 INFO [coleta.vercel]   wa_eventos_personalizados: Accessing Analytics custom events requires an Enterprise or Pro plan.
+2026-12-05 17:33:15,251 INFO [coleta.vercel]   speed_insights_lcp: Invalid request: the hobby plan only grants access to the latest 7 days of data.
+2026-12-05 17:33:16,902 INFO [coleta.vercel]   wa_historico_completo_teste: The hobby plan grants access to the latest 31 days of Web Analytics data.
+2026-12-05 17:33:18,550 INFO [coleta.vercel]   obs_requisicoes_30d_teste: Observability Plus is required for this query.
+2026-12-05 17:33:20,620 INFO [coleta.vercel]   obs_requisicoes_24h_total: ok
+2026-12-05 17:33:22,206 INFO [coleta.vercel]   obs_requisicoes_24h_httpStatus: Observability Plus is required for this query.
+2026-12-05 17:33:23,770 INFO [coleta.vercel]   obs_requisicoes_24h_pathType: Observability Plus is required for this query.
+2026-12-05 17:33:25,379 INFO [coleta.vercel]   obs_requisicoes_24h_cacheResult: Observability Plus is required for this query.
+2026-12-05 17:33:27,216 INFO [coleta.vercel]   obs_requisicoes_24h_botCategory: ok
+2026-12-05 17:33:29,079 INFO [coleta.vercel]   obs_requisicoes_24h_requestHostname: ok
+2026-12-05 17:33:30,994 INFO [coleta.vercel]   obs_requisicoes_24h_environment: Observability Plus is required for this query.
+2026-12-05 17:33:33,085 INFO [coleta.vercel]   obs_requisicoes_24h_route: ok
+2026-12-05 17:33:34,729 INFO [coleta.vercel]   obs_requisicoes_24h_requestMethod: Observability Plus is required for this query.
+2026-12-05 17:33:36,379 INFO [coleta.vercel]   obs_funcoes_24h_status: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:33:38,165 INFO [coleta.vercel]   obs_funcoes_24h_duracao: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:33:39,761 INFO [coleta.vercel]   obs_funcoes_24h_duracao_p95: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:33:41,402 INFO [coleta.vercel]   obs_ttfb_24h_p75: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:33:43,319 INFO [coleta.vercel]   obs_transferencia_24h: Observability Plus is required for this query.
+2026-12-05 17:33:45,356 INFO [coleta.vercel]   obs_ai_crawlers_24h: Observability Plus is required for this query.
+2026-12-05 17:34:34,327 INFO [coleta.vercel] Vercel Web Analytics: janela 2026-11-05T03:00:00Z -> 2026-12-05T03:00:00Z 
+2026-12-05 17:34:36,713 INFO [coleta.vercel]   wa_total_todas_views: ok
+2026-12-05 17:34:38,586 INFO [coleta.vercel]   wa_total_todas_visitantes: ok
+2026-12-05 17:34:40,936 INFO [coleta.vercel]   wa_total_admin_views: ok
+2026-12-05 17:34:42,809 INFO [coleta.vercel]   wa_total_admin_visitantes: ok
+2026-12-05 17:34:46,207 INFO [coleta.vercel]   wa_total_admin_horario: ok
+2026-12-05 17:34:48,714 INFO [coleta.vercel]   wa_pageviews_horario: ok
+2026-12-05 17:34:51,514 INFO [coleta.vercel]   wa_visitantes_periodo: ok
+2026-12-05 17:34:53,628 INFO [coleta.vercel]   wa_visitantes_horario: ok
+2026-12-05 17:36:22,571 INFO [coleta.vercel]   wa_dim_route_views: ok
+2026-12-05 17:36:25,079 INFO [coleta.vercel]   wa_dim_route_visitantes: ok
+2026-12-05 17:36:26,999 INFO [coleta.vercel]   wa_dim_requestPath_views: ok
+2026-12-05 17:36:28,784 INFO [coleta.vercel]   wa_dim_requestPath_visitantes: ok
+2026-12-05 17:36:31,254 INFO [coleta.vercel]   wa_dim_requestHostname_views: ok
+2026-12-05 17:36:33,320 INFO [coleta.vercel]   wa_dim_requestHostname_visitantes: ok
+2026-12-05 17:36:35,422 INFO [coleta.vercel]   wa_dim_referrerHostname_views: ok
+2026-12-05 17:36:37,595 INFO [coleta.vercel]   wa_dim_referrerHostname_visitantes: ok
+2026-12-05 17:36:39,917 INFO [coleta.vercel]   wa_dim_country_views: ok
+2026-12-05 17:36:42,010 INFO [coleta.vercel]   wa_dim_country_visitantes: ok
+2026-12-05 17:36:45,063 INFO [coleta.vercel]   wa_dim_deviceType_views: ok
+2026-12-05 17:36:46,992 INFO [coleta.vercel]   wa_dim_deviceType_visitantes: ok
+2026-12-05 17:36:49,507 INFO [coleta.vercel]   wa_dim_osName_views: ok
+2026-12-05 17:36:51,453 INFO [coleta.vercel]   wa_dim_osName_visitantes: ok
+2026-12-05 17:36:54,019 INFO [coleta.vercel]   wa_dim_browserName_views: ok
+2026-12-05 17:36:56,232 INFO [coleta.vercel]   wa_dim_browserName_visitantes: ok
+2026-12-05 17:36:58,365 INFO [coleta.vercel]   wa_dim_utmSource_views: ok
+2026-12-05 17:37:00,989 INFO [coleta.vercel]   wa_dim_utmSource_visitantes: ok
+2026-12-05 17:37:02,841 INFO [coleta.vercel]   wa_dim_utmMedium_views: ok
+2026-12-05 17:37:05,078 INFO [coleta.vercel]   wa_dim_utmMedium_visitantes: ok
+2026-12-05 17:37:08,128 INFO [coleta.vercel]   wa_dim_utmCampaign_views: ok
+2026-12-05 17:37:10,075 INFO [coleta.vercel]   wa_dim_utmCampaign_visitantes: ok
+2026-12-05 17:37:11,981 INFO [coleta.vercel]   wa_dim_utmContent_views: ok
+2026-12-05 17:37:14,167 INFO [coleta.vercel]   wa_dim_utmContent_visitantes: ok
+2026-12-05 17:37:16,109 INFO [coleta.vercel]   wa_dim_utmTerm_views: ok
+2026-12-05 17:37:18,144 INFO [coleta.vercel]   wa_dim_utmTerm_visitantes: ok
+2026-12-05 17:37:20,518 INFO [coleta.vercel]   wa_dim_environment_views: ok
+2026-12-05 17:37:22,689 INFO [coleta.vercel]   wa_dim_environment_visitantes: ok
+2026-12-05 17:37:24,780 INFO [coleta.vercel]   wa_dim_botStatus_views: ok
+2026-12-05 17:37:27,022 INFO [coleta.vercel]   wa_dim_botStatus_visitantes: ok
+2026-12-05 17:37:28,921 INFO [coleta.vercel]   wa_dim_route_horario_views: ok
+2026-12-05 17:37:31,157 INFO [coleta.vercel]   wa_dim_route_x_referrer_views: ok
+2026-12-05 17:37:33,211 INFO [coleta.vercel]   wa_dim_route_x_device_views: ok
+2026-12-05 17:37:35,778 INFO [coleta.vercel]   wa_dim_referrer_horario_views: ok
+2026-12-05 17:37:38,041 INFO [coleta.vercel]   wa_dim_device_horario_views: ok
+2026-12-05 17:37:39,639 INFO [coleta.vercel]   wa_eventos_personalizados: Accessing Analytics custom events requires an Enterprise or Pro plan.
+2026-12-05 17:37:42,057 INFO [coleta.vercel]   speed_insights_lcp_7d: A subscription to Speed Insights Plus is required
+2026-12-05 17:37:43,708 INFO [coleta.vercel]   wa_historico_completo_teste: The hobby plan grants access to the latest 31 days of Web Analytics data.
+2026-12-05 17:37:45,461 INFO [coleta.vercel]   obs_requisicoes_30d_teste: Observability Plus is required for this query.
+2026-12-05 17:37:47,697 INFO [coleta.vercel]   obs_requisicoes_24h_total: ok
+2026-12-05 17:37:49,406 INFO [coleta.vercel]   obs_requisicoes_24h_httpStatus: Observability Plus is required for this query.
+2026-12-05 17:37:50,960 INFO [coleta.vercel]   obs_requisicoes_24h_pathType: Observability Plus is required for this query.
+2026-12-05 17:37:53,307 INFO [coleta.vercel]   obs_requisicoes_24h_cacheResult: Observability Plus is required for this query.
+2026-12-05 17:37:55,201 INFO [coleta.vercel]   obs_requisicoes_24h_botCategory: ok
+2026-12-05 17:37:56,968 INFO [coleta.vercel]   obs_requisicoes_24h_requestHostname: ok
+2026-12-05 17:37:58,654 INFO [coleta.vercel]   obs_requisicoes_24h_environment: Observability Plus is required for this query.
+2026-12-05 17:38:00,617 INFO [coleta.vercel]   obs_requisicoes_24h_route: ok
+2026-12-05 17:38:02,261 INFO [coleta.vercel]   obs_requisicoes_24h_requestMethod: Observability Plus is required for this query.
+2026-12-05 17:38:03,908 INFO [coleta.vercel]   obs_funcoes_24h_status: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:38:05,959 INFO [coleta.vercel]   obs_funcoes_24h_duracao: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:38:07,882 INFO [coleta.vercel]   obs_funcoes_24h_duracao_p95: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:38:09,645 INFO [coleta.vercel]   obs_ttfb_24h_p75: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:38:11,304 INFO [coleta.vercel]   obs_transferencia_24h: Observability Plus is required for this query.
+2026-12-05 17:38:13,065 INFO [coleta.vercel]   obs_ai_crawlers_24h: Observability Plus is required for this query.
+2026-12-05 17:38:59,527 INFO [coleta.complementar] GitHub: ok
+2026-12-05 17:39:02,646 INFO [coleta.complementar] Supabase público: 15 publicações; restritas={'contact_submissions': 401, 'profiles': 401, 'landing_audit_logs': 401, 'landing_versions': 401, 'landing_pages': 401, 'landing_assets': 401}
+2026-12-05 17:39:02,762 INFO [coleta.complementar] Repositório: HEAD 6050a4e em feat/galeria-drive
+2026-12-05 17:39:07,075 INFO [coleta.complementar] Vercel projeto: 4 deployments
+2026-12-05 17:41:08,679 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 2
+2026-12-05 17:41:23,046 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 17:42:53,600 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 17:43:04,520 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 17:43:09,209 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 17:43:46,981 INFO [coleta.vercel] Vercel Web Analytics: janela 2026-11-05T03:00:00Z -> 2026-12-05T03:00:00Z 
+2026-12-05 17:43:50,202 INFO [coleta.vercel]   wa_total_todas_views: ok
+2026-12-05 17:43:52,087 INFO [coleta.vercel]   wa_total_todas_visitantes: ok
+2026-12-05 17:43:55,368 INFO [coleta.vercel]   wa_total_admin_views: ok
+2026-12-05 17:43:57,314 INFO [coleta.vercel]   wa_total_admin_visitantes: ok
+2026-12-05 17:43:59,262 INFO [coleta.vercel]   wa_pageviews_periodo: ok
+2026-12-05 17:44:01,074 INFO [coleta.vercel]   wa_visitantes_periodo: ok
+2026-12-05 17:44:12,581 INFO [coleta.vercel]   dia 2026-11-05: ok
+2026-12-05 17:44:22,676 INFO [coleta.vercel]   dia 2026-11-06: ok
+2026-12-05 17:44:31,785 INFO [coleta.vercel]   dia 2026-11-07: ok
+2026-12-05 17:44:40,879 INFO [coleta.vercel]   dia 2026-11-08: ok
+2026-12-05 17:44:51,129 INFO [coleta.vercel]   dia 2026-11-09: ok
+2026-12-05 17:45:02,530 INFO [coleta.vercel]   dia 2026-11-10: ok
+2026-12-05 17:45:12,596 INFO [coleta.vercel]   dia 2026-11-11: ok
+2026-12-05 17:45:25,413 INFO [coleta.vercel]   dia 2026-11-12: ok
+2026-12-05 17:45:35,479 INFO [coleta.vercel]   dia 2026-11-13: ok
+2026-12-05 17:45:45,524 INFO [coleta.vercel]   dia 2026-11-14: ok
+2026-12-05 17:45:55,324 INFO [coleta.vercel]   dia 2026-11-15: ok
+2026-12-05 17:46:05,113 INFO [coleta.vercel]   dia 2026-11-16: ok
+2026-12-05 17:46:15,275 INFO [coleta.vercel]   dia 2026-11-17: ok
+2026-12-05 17:46:25,552 INFO [coleta.vercel]   dia 2026-11-18: ok
+2026-12-05 17:46:35,054 INFO [coleta.vercel]   dia 2026-11-19: ok
+2026-12-05 17:46:45,297 INFO [coleta.vercel]   dia 2026-11-20: ok
+2026-12-05 17:46:55,165 INFO [coleta.vercel]   dia 2026-11-21: ok
+2026-12-05 17:47:04,588 INFO [coleta.vercel]   dia 2026-11-22: ok
+2026-12-05 17:47:14,852 INFO [coleta.vercel]   dia 2026-11-23: ok
+2026-12-05 17:47:24,527 INFO [coleta.vercel]   dia 2026-11-24: ok
+2026-12-05 17:47:34,958 INFO [coleta.vercel]   dia 2026-11-25: ok
+2026-12-05 17:47:44,316 INFO [coleta.vercel]   dia 2026-11-26: ok
+2026-12-05 17:47:54,478 INFO [coleta.vercel]   dia 2026-11-27: ok
+2026-12-05 17:48:04,043 INFO [coleta.vercel]   dia 2026-11-28: ok
+2026-12-05 17:48:14,109 INFO [coleta.vercel]   dia 2026-11-29: ok
+2026-12-05 17:48:24,029 INFO [coleta.vercel]   dia 2026-11-30: ok
+2026-12-05 17:48:33,668 INFO [coleta.vercel]   dia 2026-12-01: ok
+2026-12-05 17:48:45,395 INFO [coleta.vercel]   dia 2026-12-02: ok
+2026-12-05 17:48:58,222 INFO [coleta.vercel]   dia 2026-12-03: ok
+2026-12-05 17:49:08,703 INFO [coleta.vercel]   dia 2026-12-04: ok
+2026-12-05 17:49:33,768 INFO [coleta.vercel]   wa_dim_route_views: ok
+2026-12-05 17:49:35,746 INFO [coleta.vercel]   wa_dim_route_visitantes: ok
+2026-12-05 17:49:37,636 INFO [coleta.vercel]   wa_dim_requestPath_views: ok
+2026-12-05 17:49:39,656 INFO [coleta.vercel]   wa_dim_requestPath_visitantes: ok
+2026-12-05 17:49:41,912 INFO [coleta.vercel]   wa_dim_requestHostname_views: ok
+2026-12-05 17:49:44,383 INFO [coleta.vercel]   wa_dim_requestHostname_visitantes: ok
+2026-12-05 17:49:46,200 INFO [coleta.vercel]   wa_dim_referrerHostname_views: ok
+2026-12-05 17:49:48,337 INFO [coleta.vercel]   wa_dim_referrerHostname_visitantes: ok
+2026-12-05 17:49:50,228 INFO [coleta.vercel]   wa_dim_country_views: ok
+2026-12-05 17:49:52,717 INFO [coleta.vercel]   wa_dim_country_visitantes: ok
+2026-12-05 17:49:54,652 INFO [coleta.vercel]   wa_dim_deviceType_views: ok
+2026-12-05 17:49:56,536 INFO [coleta.vercel]   wa_dim_deviceType_visitantes: ok
+2026-12-05 17:49:58,457 INFO [coleta.vercel]   wa_dim_osName_views: ok
+2026-12-05 17:50:01,198 INFO [coleta.vercel]   wa_dim_osName_visitantes: ok
+2026-12-05 17:50:08,197 INFO [coleta.vercel]   wa_dim_browserName_views: ok
+2026-12-05 17:50:10,301 INFO [coleta.vercel]   wa_dim_browserName_visitantes: ok
+2026-12-05 17:50:12,657 INFO [coleta.vercel]   wa_dim_utmSource_views: ok
+2026-12-05 17:50:14,595 INFO [coleta.vercel]   wa_dim_utmSource_visitantes: ok
+2026-12-05 17:50:16,538 INFO [coleta.vercel]   wa_dim_utmMedium_views: ok
+2026-12-05 17:50:18,510 INFO [coleta.vercel]   wa_dim_utmMedium_visitantes: ok
+2026-12-05 17:50:20,454 INFO [coleta.vercel]   wa_dim_utmCampaign_views: ok
+2026-12-05 17:50:22,814 INFO [coleta.vercel]   wa_dim_utmCampaign_visitantes: ok
+2026-12-05 17:50:24,826 INFO [coleta.vercel]   wa_dim_utmContent_views: ok
+2026-12-05 17:50:26,890 INFO [coleta.vercel]   wa_dim_utmContent_visitantes: ok
+2026-12-05 17:50:29,125 INFO [coleta.vercel]   wa_dim_utmTerm_views: ok
+2026-12-05 17:50:31,201 INFO [coleta.vercel]   wa_dim_utmTerm_visitantes: ok
+2026-12-05 17:50:33,466 INFO [coleta.vercel]   wa_dim_environment_views: ok
+2026-12-05 17:50:35,418 INFO [coleta.vercel]   wa_dim_environment_visitantes: ok
+2026-12-05 17:50:37,527 INFO [coleta.vercel]   wa_dim_botStatus_views: ok
+2026-12-05 17:50:40,670 INFO [coleta.vercel]   wa_dim_botStatus_visitantes: ok
+2026-12-05 17:50:43,332 INFO [coleta.vercel]   wa_dim_route_x_referrer_views: ok
+2026-12-05 17:50:46,106 INFO [coleta.vercel]   wa_dim_route_x_device_views: ok
+2026-12-05 17:50:47,629 INFO [coleta.vercel]   wa_eventos_personalizados: Accessing Analytics custom events requires an Enterprise or Pro plan.
+2026-12-05 17:50:49,833 INFO [coleta.vercel]   speed_insights_lcp_7d: A subscription to Speed Insights Plus is required
+2026-12-05 17:50:51,753 INFO [coleta.vercel]   wa_historico_completo_teste: The hobby plan grants access to the latest 31 days of Web Analytics data.
+2026-12-05 17:50:53,473 INFO [coleta.vercel]   obs_requisicoes_30d_teste: Observability Plus is required for this query.
+2026-12-05 17:50:55,338 INFO [coleta.vercel]   obs_requisicoes_24h_total: ok
+2026-12-05 17:50:57,001 INFO [coleta.vercel]   obs_requisicoes_24h_httpStatus: Observability Plus is required for this query.
+2026-12-05 17:50:59,779 INFO [coleta.vercel]   obs_requisicoes_24h_pathType: Observability Plus is required for this query.
+2026-12-05 17:51:01,455 INFO [coleta.vercel]   obs_requisicoes_24h_cacheResult: Observability Plus is required for this query.
+2026-12-05 17:51:03,418 INFO [coleta.vercel]   obs_requisicoes_24h_botCategory: ok
+2026-12-05 17:51:05,174 INFO [coleta.vercel]   obs_requisicoes_24h_requestHostname: ok
+2026-12-05 17:51:07,147 INFO [coleta.vercel]   obs_requisicoes_24h_environment: Observability Plus is required for this query.
+2026-12-05 17:51:09,774 INFO [coleta.vercel]   obs_requisicoes_24h_route: ok
+2026-12-05 17:51:11,389 INFO [coleta.vercel]   obs_requisicoes_24h_requestMethod: Observability Plus is required for this query.
+2026-12-05 17:51:12,996 INFO [coleta.vercel]   obs_funcoes_24h_status: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:51:14,596 INFO [coleta.vercel]   obs_funcoes_24h_duracao: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:51:16,412 INFO [coleta.vercel]   obs_funcoes_24h_duracao_p95: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:51:17,945 INFO [coleta.vercel]   obs_ttfb_24h_p75: Observability Plus is required for function invocations that start more than 30 minutes ago.
+2026-12-05 17:51:19,498 INFO [coleta.vercel]   obs_transferencia_24h: Observability Plus is required for this query.
+2026-12-05 17:51:21,338 INFO [coleta.vercel]   obs_ai_crawlers_24h: Observability Plus is required for this query.
+2026-12-05 17:52:15,324 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 17:52:34,938 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 17:52:35,627 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 17:52:38,312 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 17:54:34,945 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 17:54:36,623 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 17:56:12,218 INFO [auditoria] Auditoria v1.0.0 iniciada; fontes=['github', 'repositorio', 'supabase', 'vercel', 'vercel_projeto'] offline=True
+2026-12-05 17:56:12,269 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 17:56:16,428 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 17:56:16,531 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 17:56:18,821 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 17:56:19,986 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 17:56:22,129 INFO [validacao] Validação: dados=ok; achados de privacidade=0; arquivos com problema=0
+2026-12-05 17:56:22,524 INFO [auditoria] ZIP: /home/vinishireis/React_Projects/fecap-cases-2026/Auditoria_Analytics_FECAP_Cases_2026.zip
+2026-12-05 17:56:22,524 INFO [auditoria] Etapas: {"coleta": "não executada (modo offline/validação)", "processamento": "concluída", "graficos": "concluída", "planilha": "concluída", "relatorios_e_dashboard": "concluída", "apresentacao": "concluída", "evidencias": "concluída", "validacao": "concluída", "zip": "concluída"}
+2026-12-05 17:57:22,753 INFO [auditoria] Auditoria v1.0.0 iniciada; fontes=['github', 'repositorio', 'supabase', 'vercel', 'vercel_projeto'] offline=True
+2026-12-05 17:57:22,793 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 17:57:26,997 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 17:57:27,102 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 17:57:29,342 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 17:57:30,503 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 17:57:32,612 INFO [validacao] Validação: dados=ok; achados de privacidade=0; arquivos com problema=0
+2026-12-05 17:57:33,005 INFO [auditoria] ZIP: /home/vinishireis/React_Projects/fecap-cases-2026/Auditoria_Analytics_FECAP_Cases_2026.zip
+2026-12-05 17:57:33,005 INFO [auditoria] Etapas: {"coleta": "não executada (modo offline/validação)", "processamento": "concluída", "graficos": "concluída", "planilha": "concluída", "relatorios_e_dashboard": "concluída", "apresentacao": "concluída", "evidencias": "concluída", "validacao": "concluída", "zip": "concluída"}
+2026-12-05 17:57:41,265 INFO [auditoria] Auditoria v1.0.0 iniciada; fontes=['github', 'repositorio', 'supabase', 'vercel', 'vercel_projeto'] offline=True
+2026-12-05 17:57:41,307 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 17:57:45,470 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 17:57:45,575 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 17:57:47,847 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 17:57:49,026 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 17:57:51,097 INFO [validacao] Validação: dados=ok; achados de privacidade=0; arquivos com problema=0
+2026-12-05 17:57:51,483 INFO [auditoria] ZIP: /home/vinishireis/React_Projects/fecap-cases-2026/Auditoria_Analytics_FECAP_Cases_2026.zip
+2026-12-05 17:57:51,483 INFO [auditoria] Etapas: {"coleta": "não executada (modo offline/validação)", "processamento": "concluída", "graficos": "concluída", "planilha": "concluída", "relatorios_e_dashboard": "concluída", "apresentacao": "concluída", "evidencias": "concluída", "validacao": "concluída", "zip": "concluída"}
+2026-12-05 18:04:00,739 INFO [auditoria] Auditoria v1.0.0 iniciada; fontes=['github', 'repositorio', 'supabase', 'vercel', 'vercel_projeto'] offline=True
+2026-12-05 18:04:00,792 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 18:04:05,239 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 18:04:05,346 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 18:04:07,678 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 18:04:08,832 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 18:04:11,011 INFO [validacao] Validação: dados=ok; achados de privacidade=0; arquivos com problema=0
+2026-12-05 18:04:11,395 INFO [auditoria] ZIP: /home/vinishireis/React_Projects/fecap-cases-2026/Auditoria_Analytics_FECAP_Cases_2026.zip
+2026-12-05 18:04:11,395 INFO [auditoria] Etapas: {"coleta": "não executada (modo offline/validação)", "processamento": "concluída", "graficos": "concluída", "planilha": "concluída", "relatorios_e_dashboard": "concluída", "apresentacao": "concluída", "evidencias": "concluída", "validacao": "concluída", "zip": "concluída"}
+2026-12-05 18:17:08,215 INFO [auditoria] Auditoria v1.0.0 iniciada; fontes=['github', 'repositorio', 'supabase', 'vercel', 'vercel_projeto'] offline=True
+2026-12-05 18:17:08,264 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 18:17:12,330 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 18:17:12,432 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 18:17:14,660 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 18:17:15,790 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 18:17:17,820 INFO [validacao] Validação: dados=ok; achados de privacidade=0; arquivos com problema=0
+2026-12-05 18:17:18,202 INFO [auditoria] ZIP: /home/vinishireis/React_Projects/fecap-cases-2026/Auditoria_Analytics_FECAP_Cases_2026.zip
+2026-12-05 18:17:18,202 INFO [auditoria] Etapas: {"coleta": "não executada (modo offline/validação)", "processamento": "concluída", "graficos": "concluída", "planilha": "concluída", "relatorios_e_dashboard": "concluída", "apresentacao": "concluída", "evidencias": "concluída", "validacao": "concluída", "zip": "concluída"}
+2026-12-05 18:17:32,380 INFO [auditoria] Auditoria v1.0.0 iniciada; fontes=['github', 'repositorio', 'supabase', 'vercel', 'vercel_projeto'] offline=True
+2026-12-05 18:17:32,422 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 18:17:36,510 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 18:17:36,612 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 18:17:38,887 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 18:17:40,030 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 18:17:42,035 INFO [validacao] Validação: dados=ok; achados de privacidade=0; arquivos com problema=0
+2026-12-05 18:17:42,412 INFO [auditoria] ZIP: /home/vinishireis/React_Projects/fecap-cases-2026/Auditoria_Analytics_FECAP_Cases_2026.zip
+2026-12-05 18:17:42,412 INFO [auditoria] Etapas: {"coleta": "não executada (modo offline/validação)", "processamento": "concluída", "graficos": "concluída", "planilha": "concluída", "relatorios_e_dashboard": "concluída", "apresentacao": "concluída", "evidencias": "concluída", "validacao": "concluída", "zip": "concluída"}
+2026-12-05 18:17:56,753 INFO [auditoria] Auditoria v1.0.0 iniciada; fontes=['github', 'repositorio', 'supabase', 'vercel', 'vercel_projeto'] offline=True
+2026-12-05 18:17:56,794 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 18:18:00,890 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 18:18:00,999 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 18:18:03,217 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 18:18:04,312 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 18:18:06,313 INFO [validacao] Validação: dados=ok; achados de privacidade=0; arquivos com problema=0
+2026-12-05 18:18:06,685 INFO [auditoria] ZIP: /home/vinishireis/React_Projects/fecap-cases-2026/Auditoria_Analytics_FECAP_Cases_2026.zip
+2026-12-05 18:18:06,685 INFO [auditoria] Etapas: {"coleta": "não executada (modo offline/validação)", "processamento": "concluída", "graficos": "concluída", "planilha": "concluída", "relatorios_e_dashboard": "concluída", "apresentacao": "concluída", "evidencias": "concluída", "validacao": "concluída", "zip": "concluída"}
+2026-12-05 18:18:15,521 INFO [auditoria] Auditoria v1.0.0 iniciada; fontes=['github', 'repositorio', 'supabase', 'vercel', 'vercel_projeto'] offline=True
+2026-12-05 18:18:15,565 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 18:18:19,728 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 18:18:19,831 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 18:18:22,072 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 18:18:23,177 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 18:18:25,166 INFO [validacao] Validação: dados=ok; achados de privacidade=0; arquivos com problema=0
+2026-12-05 18:18:25,544 INFO [auditoria] ZIP: /home/vinishireis/React_Projects/fecap-cases-2026/Auditoria_Analytics_FECAP_Cases_2026.zip
+2026-12-05 18:18:25,544 INFO [auditoria] Etapas: {"coleta": "não executada (modo offline/validação)", "processamento": "concluída", "graficos": "concluída", "planilha": "concluída", "relatorios_e_dashboard": "concluída", "apresentacao": "concluída", "evidencias": "concluída", "validacao": "concluída", "zip": "concluída"}
+2026-12-05 18:18:46,340 INFO [auditoria] Auditoria v1.0.0 iniciada; fontes=['github', 'repositorio', 'supabase', 'vercel', 'vercel_projeto'] offline=True
+2026-12-05 18:18:46,385 INFO [processamento] Processamento concluído: 304 views públicas, 127 visitantes; validações com divergência: 0
+2026-12-05 18:18:50,437 INFO [graficos] Gráficos gerados: 16; não gerados (sem dados): 5
+2026-12-05 18:18:50,545 INFO [planilha] Planilha gerada: analytics-fecap-cases-2026.xlsx (24 abas)
+2026-12-05 18:18:52,786 INFO [relatorios] Relatórios gerados: {'relatorio-executivo.pdf': True, 'relatorio-executivo.docx': True, 'relatorio-tecnico.pdf': True}
+2026-12-05 18:18:53,933 INFO [apresentacao] Apresentação: 15 slides (PPTX ok, PDF ok)
+2026-12-05 18:18:55,931 INFO [validacao] Validação: dados=ok; achados de privacidade=0; arquivos com problema=0
+2026-12-05 18:18:56,301 INFO [auditoria] ZIP: /home/vinishireis/React_Projects/fecap-cases-2026/Auditoria_Analytics_FECAP_Cases_2026.zip
+2026-12-05 18:18:56,301 INFO [auditoria] Etapas: {"coleta": "não executada (modo offline/validação)", "processamento": "concluída", "graficos": "concluída", "planilha": "concluída", "relatorios_e_dashboard": "concluída", "apresentacao": "concluída", "evidencias": "concluída", "validacao": "concluída", "zip": "concluída"}

@@ -1,0 +1,20 @@
+{
+  "error": {
+    "code": "payment_required",
+    "message": "A subscription to Speed Insights Plus is required",
+    "hint": "Ask a team owner to confirm the required plan or subscription before changing billing. Retry after access is enabled.",
+    "retryable": false,
+    "userActionRequired": true,
+    "cliVersion": "65.4.0",
+    "invocationId": "bf4bef75-c884-42c8-a701-38c190f733bf"
+  },
+  "_coleta": {
+    "comando": "vercel metrics vercel.speed_insights.lcp_ms --since 2026-11-29T03:00:00Z --until 2026-12-05T03:00:00Z --granularity 1h --json --non-interactive --aggregation p75",
+    "coletado_em": "2026-12-05T20:50:49Z",
+    "granularidade_pedida": {
+      "hours": 1
+    },
+    "granularidade_efetiva": {},
+    "granularidade_respeitada": null
+  }
+}

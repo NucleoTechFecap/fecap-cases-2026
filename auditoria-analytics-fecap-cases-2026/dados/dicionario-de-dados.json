@@ -1,0 +1,35 @@
+{
+  "diario.csv": {
+    "data": "Dia local (America/Sao_Paulo)",
+    "visualizacoes": "Page views de páginas públicas no dia",
+    "visitantes_unicos_do_dia": "Visitantes distintos do dia (não somável)",
+    "visualizacoes_admin_excluidas": "Page views em /admin* no dia"
+  },
+  "semanal.csv": {
+    "visualizacoes": "Soma da série diária na semana",
+    "visitantes_unicos": "Consulta distinta da semana",
+    "visualizacoes_consulta_agregada": "Valor retornado por consulta agregada da semana (pode divergir ≤1%)",
+    "periodo_completo": "Semana com 7 dias na janela"
+  },
+  "paginas.csv": {
+    "rota": "Rota do Next.js",
+    "participacao_pct": "visualizações da rota ÷ total público × 100",
+    "media_diaria": "visualizações ÷ 30",
+    "principais_origens": "Top 3 referenciadores da rota"
+  },
+  "canais.csv": {
+    "canal": "Classificação documentada do referenciador",
+    "visitantes_soma_por_origem": "Soma dos visitantes únicos por origem (pode contar a mesma pessoa em origens distintas)"
+  },
+  "paises.csv": {
+    "codigo": "ISO 3166-1 alfa-2; '*' = agregado de países com <3 visitantes"
+  },
+  "requisicoes_24h_por_tipo.csv": {
+    "tipo": "Classificação da rota requisitada",
+    "requisicoes": "Requisições HTTP (não são visitas)"
+  },
+  "validacoes.csv": {
+    "ok": "True se a verificação passou"
+  },
+  "consolidado.json": "Base única de todos os entregáveis; ver chaves 'meta', 'kpis', 'diario', 'paginas', 'artigos', 'canais', etc."
+}

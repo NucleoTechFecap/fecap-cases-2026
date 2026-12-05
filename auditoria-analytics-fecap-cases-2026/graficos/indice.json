@@ -1,0 +1,208 @@
+[
+  {
+    "arquivo": "01-visualizacoes-diarias",
+    "titulo": "Páginas visualizadas por dia",
+    "descricao": "Quantidade de páginas abertas pelo público em cada dia.",
+    "unidade": "visualizações de página",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site. Os dias anteriores a 05/11/2026 não estão disponíveis: a ferramenta guarda os números por apenas 31 dias.",
+    "gerado": true
+  },
+  {
+    "arquivo": "02-visitantes-diarios",
+    "titulo": "Visitantes por dia",
+    "descricao": "Pessoas diferentes que visitaram o site em cada dia.",
+    "unidade": "visitantes",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site. Total de visitantes no período inteiro: 127.",
+    "gerado": true
+  },
+  {
+    "arquivo": "03-evolucao-semanal",
+    "titulo": "Evolução semanal",
+    "descricao": "Páginas visualizadas e visitantes em cada semana.",
+    "unidade": "visualizações / visitantes",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site. Os visitantes de semanas diferentes não devem ser somados.",
+    "gerado": true
+  },
+  {
+    "arquivo": "04-evolucao-mensal",
+    "titulo": "Evolução mensal",
+    "descricao": "Totais por mês dentro do período disponível.",
+    "unidade": "visualizações / visitantes",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site.",
+    "gerado": true
+  },
+  {
+    "arquivo": "05-ranking-paginas",
+    "titulo": "Páginas mais visitadas",
+    "descricao": "Páginas do site ordenadas por visualizações.",
+    "unidade": "visualizações",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site.",
+    "gerado": true
+  },
+  {
+    "arquivo": "06-ranking-artigos",
+    "titulo": "Artigos do blog mais acessados",
+    "descricao": "Leituras de cada artigo do blog.",
+    "unidade": "visualizações",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site e lista de artigos publicados no site",
+    "extracao": "05/12/2026",
+    "nota": "",
+    "gerado": true
+  },
+  {
+    "arquivo": "07-canais-aquisicao",
+    "titulo": "De onde vieram os visitantes",
+    "descricao": "Origem das visitas.",
+    "unidade": "visualizações",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "“Sem origem identificada” inclui links abertos no WhatsApp ou Instagram, QR Codes, e-mails e endereços digitados. Os links de divulgação não tinham marcação de campanha.",
+    "gerado": true
+  },
+  {
+    "arquivo": "08-dispositivos",
+    "titulo": "Tipo de aparelho",
+    "descricao": "Visitas por tipo de aparelho.",
+    "unidade": "visualizações",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site.",
+    "gerado": true
+  },
+  {
+    "arquivo": "09-navegadores",
+    "titulo": "Navegadores",
+    "descricao": "Visitas por navegadores.",
+    "unidade": "visualizações",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site. “Instagram App” e “Facebook” são navegadores internos dos aplicativos.",
+    "gerado": true
+  },
+  {
+    "arquivo": "10-sistemas-operacionais",
+    "titulo": "Sistemas operacionais",
+    "descricao": "Visitas por sistemas operacionais.",
+    "unidade": "visualizações",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site.",
+    "gerado": true
+  },
+  {
+    "arquivo": "11-paises",
+    "titulo": "Países de acesso",
+    "descricao": "Visitas por países de acesso.",
+    "unidade": "visualizações",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site. Países com menos de 3 visitantes foram agrupados em “Outros” para proteger a privacidade.",
+    "gerado": true
+  },
+  {
+    "arquivo": "12-cobertura-fases-evento",
+    "titulo": "Fases do evento comprovadas",
+    "descricao": "Mostra quais fases do evento têm números de visitas.",
+    "unidade": "% de dias com números",
+    "periodo": "19/09/2026 a 04/12/2026",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Evento: 19/10/2026 a 23/10/2026. A divulgação e o evento não podem ser comparados: a ferramenta apaga os números após 31 dias.",
+    "gerado": true
+  },
+  {
+    "arquivo": "13-mapa-calor-dia-hora",
+    "titulo": "Dias e horários de maior acesso",
+    "descricao": "Visualizações por dia da semana e hora.",
+    "unidade": "visualizações",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site. Os números aparecem nos horários com 4 ou mais visualizações.",
+    "gerado": true
+  },
+  {
+    "arquivo": "15-requisicoes-http-24h",
+    "titulo": "Requisições HTTP (24 h)",
+    "descricao": "Distribuição das requisições recebidas pela borda da Vercel.",
+    "unidade": "requisições",
+    "periodo": "04/12 17:00 a 05/12 17:00 (24 h)",
+    "fonte": "Vercel Observability (plano gratuito)",
+    "extracao": "05/12/2026",
+    "nota": "Histórico maior e códigos HTTP exigem Observability Plus (não contratado).",
+    "gerado": true
+  },
+  {
+    "arquivo": "18-github-trafego",
+    "titulo": "Tráfego do repositório GitHub",
+    "descricao": "Métricas nativas de tráfego do GitHub (janela fixa de 14 dias, dias em UTC).",
+    "unidade": "visualizações / clonagens",
+    "periodo": "21/11/2026 a 04/12/2026",
+    "fonte": "GitHub REST API (traffic)",
+    "extracao": "05/12/2026",
+    "nota": "Não somar ao tráfego do site. Clonagens incluem automações (ex.: integração com a Vercel).",
+    "gerado": true
+  },
+  {
+    "arquivo": "19-paginas-institucionais",
+    "titulo": "Páginas sobre o evento",
+    "descricao": "Visualizações e visitantes de cada página sobre o evento.",
+    "unidade": "visualizações / visitantes",
+    "periodo": "05/11/2026 a 04/12/2026 (30 dias)",
+    "fonte": "medição de audiência do site",
+    "extracao": "05/12/2026",
+    "nota": "Não inclui os acessos da equipe à área de gestão do site.",
+    "gerado": true
+  },
+  {
+    "arquivo": "14-campanhas-utm",
+    "titulo": "Principais campanhas",
+    "gerado": false,
+    "motivo": "Nenhum parâmetro UTM registrado no período (utmSource/utmMedium/utmCampaign vazios em 100% das visualizações)."
+  },
+  {
+    "arquivo": "16-evolucao-erros",
+    "titulo": "Evolução de erros HTTP",
+    "gerado": false,
+    "motivo": "Códigos de status HTTP e histórico de requisições exigem Observability Plus (não contratado)."
+  },
+  {
+    "arquivo": "17-funil-conversao",
+    "titulo": "Funil de conversão",
+    "gerado": false,
+    "motivo": "Não há eventos de conversão instrumentados (cliques em inscrição, envio de formulário); eventos personalizados exigem plano Pro."
+  },
+  {
+    "arquivo": "20-evolucao-interacoes",
+    "titulo": "Evolução das interações",
+    "gerado": false,
+    "motivo": "Nenhum evento de interação é coletado (Analytics só registra visualizações de página)."
+  },
+  {
+    "arquivo": "12b-comparativo-pre-durante-pos",
+    "titulo": "Comparativo numérico pré/durante/pós-evento",
+    "gerado": false,
+    "motivo": "Pré-evento e evento sem dados (retenção de 31 dias expirada). Substituído pelo gráfico 12 de cobertura."
+  }
+]

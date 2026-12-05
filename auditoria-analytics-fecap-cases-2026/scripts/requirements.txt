@@ -1,0 +1,6 @@
+# Dependências da auditoria (isoladas do projeto Node). Versões verificadas em 2026-12-05.
+matplotlib>=3.10
+openpyxl>=3.1
+python-docx>=1.1
+python-pptx>=0.6.21
+pillow>=10

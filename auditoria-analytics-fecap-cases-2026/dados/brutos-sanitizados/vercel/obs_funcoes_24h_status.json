@@ -1,0 +1,26 @@
+{
+  "error": {
+    "code": "payment_required",
+    "message": "Observability Plus is required for function invocations that start more than 30 minutes ago.",
+    "hint": "Observability Plus is available on Pro and Enterprise. Upgrade with `vercel buy pro --scope nucleo-techs-projects`. The add-on cannot be purchased on Hobby.",
+    "retryable": false,
+    "userActionRequired": true,
+    "next": [
+      {
+        "command": "vercel buy pro --scope nucleo-techs-projects --non-interactive",
+        "when": "a person has approved upgrading the plan"
+      }
+    ],
+    "cliVersion": "65.4.0",
+    "invocationId": "32f2622d-2eee-450e-a319-2cc18fa46340"
+  },
+  "_coleta": {
+    "comando": "vercel metrics vercel.function_invocation.count --since 2026-12-04T20:00:00Z --until 2026-12-05T20:00:00Z --granularity 1h --json --non-interactive --group-by httpStatus --limit 200",
+    "coletado_em": "2026-12-05T20:51:12Z",
+    "granularidade_pedida": {
+      "hours": 1
+    },
+    "granularidade_efetiva": {},
+    "granularidade_respeitada": null
+  }
+}
